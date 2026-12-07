@@ -1,0 +1,26 @@
+{
+  "name": "agente-whatsapp-odonto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo: atendente de IA no WhatsApp para clínica odontológica (agenda, confirmação, handoff humano).",
+  "scripts": {
+    "chat": "tsx src/cli.ts",
+    "server": "tsx src/server.ts",
+    "confirmacoes": "tsx src/jobs/confirmacoes.ts",
+    "relatorio": "tsx src/jobs/relatorio.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
