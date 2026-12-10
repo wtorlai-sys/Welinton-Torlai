@@ -1,0 +1,1188 @@
+{
+ "language_code": "por",
+ "source": "faster-whisper",
+ "words": [
+  {
+   "text": "Você",
+   "start": 0.0,
+   "end": 0.22,
+   "type": "word"
+  },
+  {
+   "text": "deixa",
+   "start": 0.22,
+   "end": 0.5,
+   "type": "word"
+  },
+  {
+   "text": "alface",
+   "start": 0.5,
+   "end": 0.92,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 0.92,
+   "end": 1.16,
+   "type": "word"
+  },
+  {
+   "text": "molho",
+   "start": 1.16,
+   "end": 1.56,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 1.56,
+   "end": 1.7,
+   "type": "word"
+  },
+  {
+   "text": "água",
+   "start": 1.7,
+   "end": 1.88,
+   "type": "word"
+  },
+  {
+   "text": "sanitária,",
+   "start": 1.88,
+   "end": 2.54,
+   "type": "word"
+  },
+  {
+   "text": "mas",
+   "start": 2.74,
+   "end": 3.0,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 3.0,
+   "end": 3.24,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 3.24,
+   "end": 3.42,
+   "type": "word"
+  },
+  {
+   "text": "da",
+   "start": 3.42,
+   "end": 3.54,
+   "type": "word"
+  },
+  {
+   "text": "lombriga",
+   "start": 3.54,
+   "end": 4.06,
+   "type": "word"
+  },
+  {
+   "text": "pode",
+   "start": 4.06,
+   "end": 4.24,
+   "type": "word"
+  },
+  {
+   "text": "sair",
+   "start": 4.24,
+   "end": 4.52,
+   "type": "word"
+  },
+  {
+   "text": "dali",
+   "start": 4.52,
+   "end": 4.78,
+   "type": "word"
+  },
+  {
+   "text": "vivo,",
+   "start": 4.78,
+   "end": 5.18,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 5.58,
+   "end": 5.8,
+   "type": "word"
+  },
+  {
+   "text": "isso",
+   "start": 5.8,
+   "end": 6.06,
+   "type": "word"
+  },
+  {
+   "text": "tem",
+   "start": 6.06,
+   "end": 6.36,
+   "type": "word"
+  },
+  {
+   "text": "explicação.",
+   "start": 6.36,
+   "end": 6.94,
+   "type": "word"
+  },
+  {
+   "text": "Esse",
+   "start": 7.52,
+   "end": 7.76,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 7.76,
+   "end": 8.14,
+   "type": "word"
+  },
+  {
+   "text": "é",
+   "start": 8.14,
+   "end": 8.34,
+   "type": "word"
+  },
+  {
+   "text": "menor",
+   "start": 8.34,
+   "end": 8.72,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 8.72,
+   "end": 8.92,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 8.92,
+   "end": 8.96,
+   "type": "word"
+  },
+  {
+   "text": "espessura",
+   "start": 8.96,
+   "end": 9.4,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 9.4,
+   "end": 9.56,
+   "type": "word"
+  },
+  {
+   "text": "um",
+   "start": 9.56,
+   "end": 9.66,
+   "type": "word"
+  },
+  {
+   "text": "fio",
+   "start": 9.66,
+   "end": 10.0,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 10.0,
+   "end": 10.1,
+   "type": "word"
+  },
+  {
+   "text": "cabelo,",
+   "start": 10.1,
+   "end": 10.6,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 10.78,
+   "end": 11.0,
+   "type": "word"
+  },
+  {
+   "text": "tem",
+   "start": 11.0,
+   "end": 11.12,
+   "type": "word"
+  },
+  {
+   "text": "uma",
+   "start": 11.12,
+   "end": 11.26,
+   "type": "word"
+  },
+  {
+   "text": "casca",
+   "start": 11.26,
+   "end": 11.66,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 11.66,
+   "end": 11.82,
+   "type": "word"
+  },
+  {
+   "text": "várias",
+   "start": 11.82,
+   "end": 12.24,
+   "type": "word"
+  },
+  {
+   "text": "camadas.",
+   "start": 12.24,
+   "end": 12.82,
+   "type": "word"
+  },
+  {
+   "text": "Por",
+   "start": 13.34,
+   "end": 13.5,
+   "type": "word"
+  },
+  {
+   "text": "dentro,",
+   "start": 13.5,
+   "end": 13.82,
+   "type": "word"
+  },
+  {
+   "text": "uma",
+   "start": 14.1,
+   "end": 14.24,
+   "type": "word"
+  },
+  {
+   "text": "camada",
+   "start": 14.24,
+   "end": 14.56,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 14.56,
+   "end": 14.72,
+   "type": "word"
+  },
+  {
+   "text": "gordura",
+   "start": 14.72,
+   "end": 15.14,
+   "type": "word"
+  },
+  {
+   "text": "funciona",
+   "start": 15.14,
+   "end": 15.52,
+   "type": "word"
+  },
+  {
+   "text": "como",
+   "start": 15.52,
+   "end": 15.82,
+   "type": "word"
+  },
+  {
+   "text": "uma",
+   "start": 15.82,
+   "end": 15.98,
+   "type": "word"
+  },
+  {
+   "text": "capa,",
+   "start": 15.98,
+   "end": 16.46,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 16.64,
+   "end": 16.84,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 16.84,
+   "end": 16.94,
+   "type": "word"
+  },
+  {
+   "text": "água",
+   "start": 16.94,
+   "end": 17.1,
+   "type": "word"
+  },
+  {
+   "text": "sanitária",
+   "start": 17.1,
+   "end": 17.58,
+   "type": "word"
+  },
+  {
+   "text": "quase",
+   "start": 17.58,
+   "end": 17.96,
+   "type": "word"
+  },
+  {
+   "text": "não",
+   "start": 17.96,
+   "end": 18.18,
+   "type": "word"
+  },
+  {
+   "text": "passa.",
+   "start": 18.18,
+   "end": 18.54,
+   "type": "word"
+  },
+  {
+   "text": "Por",
+   "start": 19.06,
+   "end": 19.24,
+   "type": "word"
+  },
+  {
+   "text": "fora,",
+   "start": 19.24,
+   "end": 19.64,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 19.92,
+   "end": 19.94,
+   "type": "word"
+  },
+  {
+   "text": "casca",
+   "start": 19.94,
+   "end": 20.22,
+   "type": "word"
+  },
+  {
+   "text": "é",
+   "start": 20.22,
+   "end": 20.32,
+   "type": "word"
+  },
+  {
+   "text": "rugosa",
+   "start": 20.32,
+   "end": 20.78,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 20.78,
+   "end": 20.98,
+   "type": "word"
+  },
+  {
+   "text": "grudenta,",
+   "start": 20.98,
+   "end": 21.44,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 21.82,
+   "end": 21.94,
+   "type": "word"
+  },
+  {
+   "text": "prende",
+   "start": 21.94,
+   "end": 22.32,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 22.32,
+   "end": 22.42,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 22.42,
+   "end": 22.6,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 22.6,
+   "end": 22.7,
+   "type": "word"
+  },
+  {
+   "text": "folha.",
+   "start": 22.7,
+   "end": 23.1,
+   "type": "word"
+  },
+  {
+   "text": "Por",
+   "start": 23.56,
+   "end": 23.72,
+   "type": "word"
+  },
+  {
+   "text": "isso,",
+   "start": 23.72,
+   "end": 23.98,
+   "type": "word"
+  },
+  {
+   "text": "quem",
+   "start": 24.18,
+   "end": 24.28,
+   "type": "word"
+  },
+  {
+   "text": "tira",
+   "start": 24.28,
+   "end": 24.66,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 24.66,
+   "end": 24.8,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 24.8,
+   "end": 25.1,
+   "type": "word"
+  },
+  {
+   "text": "não",
+   "start": 25.1,
+   "end": 25.28,
+   "type": "word"
+  },
+  {
+   "text": "é",
+   "start": 25.28,
+   "end": 25.46,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 25.46,
+   "end": 25.54,
+   "type": "word"
+  },
+  {
+   "text": "produto,",
+   "start": 25.54,
+   "end": 25.86,
+   "type": "word"
+  },
+  {
+   "text": "é",
+   "start": 26.24,
+   "end": 26.36,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 26.36,
+   "end": 26.44,
+   "type": "word"
+  },
+  {
+   "text": "sua",
+   "start": 26.44,
+   "end": 26.6,
+   "type": "word"
+  },
+  {
+   "text": "mão.",
+   "start": 26.6,
+   "end": 26.92,
+   "type": "word"
+  },
+  {
+   "text": "Lave",
+   "start": 27.48,
+   "end": 27.84,
+   "type": "word"
+  },
+  {
+   "text": "folha",
+   "start": 27.84,
+   "end": 28.34,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 28.34,
+   "end": 28.52,
+   "type": "word"
+  },
+  {
+   "text": "folha",
+   "start": 28.52,
+   "end": 28.98,
+   "type": "word"
+  },
+  {
+   "text": "em",
+   "start": 28.98,
+   "end": 29.16,
+   "type": "word"
+  },
+  {
+   "text": "água",
+   "start": 29.16,
+   "end": 29.38,
+   "type": "word"
+  },
+  {
+   "text": "corrente,",
+   "start": 29.38,
+   "end": 29.94,
+   "type": "word"
+  },
+  {
+   "text": "esfregando",
+   "start": 30.2,
+   "end": 30.68,
+   "type": "word"
+  },
+  {
+   "text": "os",
+   "start": 30.68,
+   "end": 30.86,
+   "type": "word"
+  },
+  {
+   "text": "dois",
+   "start": 30.86,
+   "end": 31.08,
+   "type": "word"
+  },
+  {
+   "text": "lados.",
+   "start": 31.08,
+   "end": 31.44,
+   "type": "word"
+  },
+  {
+   "text": "Só",
+   "start": 31.86,
+   "end": 32.14,
+   "type": "word"
+  },
+  {
+   "text": "depois",
+   "start": 32.14,
+   "end": 32.6,
+   "type": "word"
+  },
+  {
+   "text": "deixe",
+   "start": 32.6,
+   "end": 32.9,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 32.9,
+   "end": 33.0,
+   "type": "word"
+  },
+  {
+   "text": "molho,",
+   "start": 33.0,
+   "end": 33.38,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 33.52,
+   "end": 33.62,
+   "type": "word"
+  },
+  {
+   "text": "é",
+   "start": 33.62,
+   "end": 33.68,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 33.68,
+   "end": 33.76,
+   "type": "word"
+  },
+  {
+   "text": "as",
+   "start": 33.76,
+   "end": 33.86,
+   "type": "word"
+  },
+  {
+   "text": "bactérias.",
+   "start": 33.86,
+   "end": 34.48,
+   "type": "word"
+  },
+  {
+   "text": "Agora",
+   "start": 34.98,
+   "end": 35.36,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 35.36,
+   "end": 35.72,
+   "type": "word"
+  },
+  {
+   "text": "mais",
+   "start": 35.72,
+   "end": 36.02,
+   "type": "word"
+  },
+  {
+   "text": "estranho.",
+   "start": 36.02,
+   "end": 36.64,
+   "type": "word"
+  },
+  {
+   "text": "Esse",
+   "start": 37.04,
+   "end": 37.26,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 37.26,
+   "end": 37.58,
+   "type": "word"
+  },
+  {
+   "text": "não",
+   "start": 37.58,
+   "end": 37.86,
+   "type": "word"
+  },
+  {
+   "text": "fica",
+   "start": 37.86,
+   "end": 38.24,
+   "type": "word"
+  },
+  {
+   "text": "pronto",
+   "start": 38.24,
+   "end": 38.56,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 38.56,
+   "end": 38.76,
+   "type": "word"
+  },
+  {
+   "text": "hora.",
+   "start": 38.76,
+   "end": 39.02,
+   "type": "word"
+  },
+  {
+   "text": "Ele",
+   "start": 39.4,
+   "end": 39.52,
+   "type": "word"
+  },
+  {
+   "text": "precisa",
+   "start": 39.52,
+   "end": 39.82,
+   "type": "word"
+  },
+  {
+   "text": "passar",
+   "start": 39.82,
+   "end": 40.16,
+   "type": "word"
+  },
+  {
+   "text": "semanas",
+   "start": 40.16,
+   "end": 40.84,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 40.84,
+   "end": 41.12,
+   "type": "word"
+  },
+  {
+   "text": "terra.",
+   "start": 41.12,
+   "end": 41.46,
+   "type": "word"
+  },
+  {
+   "text": "E",
+   "start": 41.9,
+   "end": 42.0,
+   "type": "word"
+  },
+  {
+   "text": "depois,",
+   "start": 42.0,
+   "end": 42.32,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 42.64,
+   "end": 42.76,
+   "type": "word"
+  },
+  {
+   "text": "terra",
+   "start": 42.76,
+   "end": 42.96,
+   "type": "word"
+  },
+  {
+   "text": "úmida",
+   "start": 42.96,
+   "end": 43.44,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 43.44,
+   "end": 43.52,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 43.52,
+   "end": 43.6,
+   "type": "word"
+  },
+  {
+   "text": "sombra,",
+   "start": 43.6,
+   "end": 44.04,
+   "type": "word"
+  },
+  {
+   "text": "pode",
+   "start": 44.32,
+   "end": 44.48,
+   "type": "word"
+  },
+  {
+   "text": "continuar",
+   "start": 44.48,
+   "end": 44.9,
+   "type": "word"
+  },
+  {
+   "text": "vivo",
+   "start": 44.9,
+   "end": 45.28,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 45.28,
+   "end": 45.58,
+   "type": "word"
+  },
+  {
+   "text": "anos.",
+   "start": 45.58,
+   "end": 45.9,
+   "type": "word"
+  },
+  {
+   "text": "Mas",
+   "start": 46.48,
+   "end": 46.68,
+   "type": "word"
+  },
+  {
+   "text": "ele",
+   "start": 46.68,
+   "end": 46.82,
+   "type": "word"
+  },
+  {
+   "text": "tem",
+   "start": 46.82,
+   "end": 47.16,
+   "type": "word"
+  },
+  {
+   "text": "um",
+   "start": 47.16,
+   "end": 47.28,
+   "type": "word"
+  },
+  {
+   "text": "ponto",
+   "start": 47.28,
+   "end": 47.52,
+   "type": "word"
+  },
+  {
+   "text": "fraco,",
+   "start": 47.52,
+   "end": 48.02,
+   "type": "word"
+  },
+  {
+   "text": "calor.",
+   "start": 48.32,
+   "end": 48.7,
+   "type": "word"
+  },
+  {
+   "text": "Água",
+   "start": 49.4,
+   "end": 49.68,
+   "type": "word"
+  },
+  {
+   "text": "fervendo",
+   "start": 49.68,
+   "end": 50.2,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 50.2,
+   "end": 50.32,
+   "type": "word"
+  },
+  {
+   "text": "comida",
+   "start": 50.32,
+   "end": 50.58,
+   "type": "word"
+  },
+  {
+   "text": "bem",
+   "start": 50.58,
+   "end": 50.98,
+   "type": "word"
+  },
+  {
+   "text": "cozida",
+   "start": 50.98,
+   "end": 51.46,
+   "type": "word"
+  },
+  {
+   "text": "matam",
+   "start": 51.46,
+   "end": 52.04,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 52.04,
+   "end": 52.2,
+   "type": "word"
+  },
+  {
+   "text": "ovo.",
+   "start": 52.2,
+   "end": 52.44,
+   "type": "word"
+  },
+  {
+   "text": "Se",
+   "start": 52.9,
+   "end": 53.08,
+   "type": "word"
+  },
+  {
+   "text": "tem",
+   "start": 53.08,
+   "end": 53.22,
+   "type": "word"
+  },
+  {
+   "text": "criança",
+   "start": 53.22,
+   "end": 53.56,
+   "type": "word"
+  },
+  {
+   "text": "brincando",
+   "start": 53.56,
+   "end": 54.0,
+   "type": "word"
+  },
+  {
+   "text": "na",
+   "start": 54.0,
+   "end": 54.16,
+   "type": "word"
+  },
+  {
+   "text": "terra,",
+   "start": 54.16,
+   "end": 54.5,
+   "type": "word"
+  },
+  {
+   "text": "cuidado.",
+   "start": 54.8,
+   "end": 55.1,
+   "type": "word"
+  },
+  {
+   "text": "O",
+   "start": 55.1,
+   "end": 55.78,
+   "type": "word"
+  },
+  {
+   "text": "ovo",
+   "start": 55.78,
+   "end": 55.96,
+   "type": "word"
+  },
+  {
+   "text": "gruda",
+   "start": 55.96,
+   "end": 56.38,
+   "type": "word"
+  },
+  {
+   "text": "embaixo",
+   "start": 56.38,
+   "end": 56.7,
+   "type": "word"
+  },
+  {
+   "text": "da",
+   "start": 56.7,
+   "end": 56.88,
+   "type": "word"
+  },
+  {
+   "text": "unha",
+   "start": 56.88,
+   "end": 57.22,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 57.22,
+   "end": 57.36,
+   "type": "word"
+  },
+  {
+   "text": "vai",
+   "start": 57.36,
+   "end": 57.5,
+   "type": "word"
+  },
+  {
+   "text": "direto",
+   "start": 57.5,
+   "end": 58.04,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 58.04,
+   "end": 58.18,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 58.18,
+   "end": 58.26,
+   "type": "word"
+  },
+  {
+   "text": "boca.",
+   "start": 58.26,
+   "end": 58.52,
+   "type": "word"
+  },
+  {
+   "text": "Então,",
+   "start": 59.02,
+   "end": 59.3,
+   "type": "word"
+  },
+  {
+   "text": "mão",
+   "start": 59.68,
+   "end": 59.96,
+   "type": "word"
+  },
+  {
+   "text": "lavada,",
+   "start": 59.96,
+   "end": 60.52,
+   "type": "word"
+  },
+  {
+   "text": "unha",
+   "start": 60.78,
+   "end": 61.06,
+   "type": "word"
+  },
+  {
+   "text": "curta",
+   "start": 61.06,
+   "end": 61.56,
+   "type": "word"
+  },
+  {
+   "text": "e",
+   "start": 61.56,
+   "end": 61.84,
+   "type": "word"
+  },
+  {
+   "text": "salada",
+   "start": 61.84,
+   "end": 62.3,
+   "type": "word"
+  },
+  {
+   "text": "lavada",
+   "start": 62.3,
+   "end": 62.76,
+   "type": "word"
+  },
+  {
+   "text": "folha",
+   "start": 62.76,
+   "end": 63.22,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 63.22,
+   "end": 63.38,
+   "type": "word"
+  },
+  {
+   "text": "folha.",
+   "start": 63.38,
+   "end": 63.84,
+   "type": "word"
+  },
+  {
+   "text": "Aí",
+   "start": 64.22,
+   "end": 64.44,
+   "type": "word"
+  },
+  {
+   "text": "sim,",
+   "start": 64.44,
+   "end": 64.8,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 65.06,
+   "end": 65.08,
+   "type": "word"
+  },
+  {
+   "text": "água",
+   "start": 65.08,
+   "end": 65.28,
+   "type": "word"
+  },
+  {
+   "text": "sanitária",
+   "start": 65.28,
+   "end": 65.82,
+   "type": "word"
+  },
+  {
+   "text": "termina",
+   "start": 65.82,
+   "end": 66.18,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 66.18,
+   "end": 66.24,
+   "type": "word"
+  },
+  {
+   "text": "serviço.",
+   "start": 66.24,
+   "end": 66.76,
+   "type": "word"
+  },
+  {
+   "text": "Você",
+   "start": 67.22,
+   "end": 67.44,
+   "type": "word"
+  },
+  {
+   "text": "lava",
+   "start": 67.44,
+   "end": 67.7,
+   "type": "word"
+  },
+  {
+   "text": "folha",
+   "start": 67.7,
+   "end": 68.06,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 68.06,
+   "end": 68.16,
+   "type": "word"
+  },
+  {
+   "text": "folha?",
+   "start": 68.16,
+   "end": 68.56,
+   "type": "word"
+  },
+  {
+   "text": "Comenta",
+   "start": 68.86,
+   "end": 69.12,
+   "type": "word"
+  },
+  {
+   "text": "aqui.",
+   "start": 69.12,
+   "end": 69.36,
+   "type": "word"
+  }
+ ]
+}
