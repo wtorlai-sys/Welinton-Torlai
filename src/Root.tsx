@@ -5,6 +5,7 @@ import {TestScene, TEST_SCENE_FRAMES} from './scenes/TestScene';
 import {PANELS, Storyboard} from './episodes/dormir/Storyboard';
 import {CastSheet} from './scenes/CastSheet';
 import {DORMIR_FPS, DORMIR_FRAMES, DormirVideo} from './episodes/dormir/Video';
+import {LOMBRIGA_FPS, LOMBRIGA_FRAMES, LombrigaVideo} from './episodes/lombriga/Video';
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -17,5 +18,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Dormir" component={DormirVideo} durationInFrames={DORMIR_FRAMES} fps={DORMIR_FPS} width={VIDEO.width} height={VIDEO.height} />
 		{/* Episódio "Dormir no mesmo lugar": storyboard (1 frame = 1 quadro-chave) */}
 		<Composition id="DormirStoryboard" component={Storyboard} durationInFrames={PANELS.length} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
+		{/* Episódio "Lombriga — o ovo e a água sanitária" (skill facebook-viral-02) */}
+		<Composition id="Lombriga" component={LombrigaVideo} durationInFrames={LOMBRIGA_FRAMES} fps={LOMBRIGA_FPS} width={VIDEO.width} height={VIDEO.height} />
 	</>
 );
