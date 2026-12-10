@@ -10,6 +10,7 @@ import {mulberry32} from '../../style/random';
 import {clamp, sr} from '../../style/easing';
 import {PALETTE} from '../../style/constants';
 import {SKIN} from '../../components/Character2D';
+import {LPLettuce} from './lowpoly';
 
 type G = Omit<React.ComponentProps<'group'>, 'children'>;
 
@@ -215,7 +216,7 @@ export const SoakBowl: React.FC<{water?: string; bubbles?: number; t?: number} &
 			<mesh material={waterMat} position={[0, 0.095, 0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}>
 				<circleGeometry args={[0.15, 40]} />
 			</mesh>
-			<Lettuce position={[0, 0.03, 0]} s={1.3} />
+			<LPLettuce position={[0, 0.03, 0]} s={1.3} />
 			{bubbles > 0 &&
 				Array.from({length: 8}, (_, i) => {
 					const ph = (t * 0.6 + i / 8) % 1;

@@ -6,7 +6,7 @@ import {makePlainMaterial, makeWoodMaterial} from '../../style/materials';
 type G = Omit<React.ComponentProps<'group'>, 'children'>;
 
 /** Bancada encostada na parede (fundo em -Z). */
-export const Counter: React.FC<{length?: number; color?: string; top?: string; upper?: string} & G> = ({length = 2.4, color = '#2BA59B', top = '#EDE6DA', upper = '#F2C230', ...g}) => {
+export const Counter: React.FC<{length?: number; color?: string; top?: string; upper?: string; door?: string} & G> = ({length = 2.4, color = '#2BA59B', top = '#EDE6DA', upper = '#F2C230', door = '#24928A', ...g}) => {
 	const doors = Math.max(2, Math.round(length / 0.6));
 	return (
 		<group {...g}>
@@ -14,7 +14,7 @@ export const Counter: React.FC<{length?: number; color?: string; top?: string; u
 				<boxGeometry args={[length, 0.86, 0.6]} />
 			</mesh>
 			{Array.from({length: doors}, (_, i) => (
-				<mesh key={i} position={[-length / 2 + (i + 0.5) * (length / doors), 0.45, 0.301]} material={makePlainMaterial('#24928A', 0.55)}>
+				<mesh key={i} position={[-length / 2 + (i + 0.5) * (length / doors), 0.45, 0.301]} material={makePlainMaterial(door, 0.55)}>
 					<boxGeometry args={[length / doors - 0.04, 0.7, 0.01]} />
 				</mesh>
 			))}

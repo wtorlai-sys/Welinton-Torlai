@@ -1,7 +1,10 @@
 // Contorno escuro nos objetos 3D (estilo ilustrado das referências — STYLE_GUIDE §5).
 // Para cada malha filha cria um "casco" BackSide preto, escalado POR EIXO a partir do centro
 // da caixa da geometria, de modo que a espessura do traço fique igual em todos os lados.
-import React, {useLayoutEffect, useRef} from 'react';
+import React, {createContext, useContext, useLayoutEffect, useRef} from 'react';
+
+/** Desliga o contorno em toda a subárvore (episódios no visual low-poly sem traço). */
+export const InkContext = createContext(true);
 import * as THREE from 'three';
 
 const inkMat = new THREE.MeshBasicMaterial({color: '#1A1414', side: THREE.BackSide});
@@ -11,7 +14,9 @@ const center = new THREE.Vector3();
 
 export const Inked: React.FC<{children: React.ReactNode; /** espessura do traço em unidades locais do grupo */ thickness?: number}> = ({children, thickness = 0.014}) => {
 	const ref = useRef<THREE.Group>(null);
+	const enabled = useContext(InkContext);
 	useLayoutEffect(() => {
+		if (!enabled) return;
 		const hulls: THREE.Mesh[] = [];
 		ref.current?.traverse((o) => {
 			const m = o as THREE.Mesh;

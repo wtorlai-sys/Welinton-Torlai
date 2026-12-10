@@ -5,18 +5,17 @@ import React, {createContext, useContext, useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import * as THREE from 'three';
-import {pose2D} from '../../components/Character2D';
 import {Lighting, LightingPreset} from '../../components/Lighting';
 import {CameraRig, Shake, Shot} from '../../components/CameraRig';
 import {Captions} from '../../components/Captions';
-import {Tree} from '../../components/scenery';
+import {InkContext, Tree} from '../../components/scenery';
 import {parseTimestamps, Word} from '../../lib/timestamps';
 import {PALETTE} from '../../style/constants';
 import {clamp, sr} from '../../style/easing';
 import {hash1} from '../../style/random';
 import {makePlainMaterial} from '../../style/materials';
-import {Kitchen2, Street2} from '../dormir/sets';
-import {C2, KitchenSun} from '../dormir/Storyboard';
+import {Street2} from '../dormir/sets';
+import {LOOKS, LPKitchen, mixPose, Person3D, POSES3} from './lowpoly';
 import {BleachBottle, Bacteria, BoilingWater, ChlorineDrops, Egg, EggCut, Faucet, Finger, Flame, FocusRing, Hair, LeafSurface, LooseLeaf, Magnifier, SoakBowl, SoilBlock} from './props';
 import {DataPill, Flash, IconCue, TopLabel, TopText, VerdictIcon} from './overlays';
 
@@ -77,8 +76,7 @@ const COUNTER_Y = 0.54;
 /** Cozinha com tigela de molho, frasco de água sanitária e pia com torneira. */
 const KitchenSet: React.FC<{t: number; bacteria?: number; faucet?: number; bowl?: boolean}> = ({t, bacteria = -1, faucet = 0, bowl = true}) => (
 	<>
-		<Kitchen2 />
-		<KitchenSun />
+		<LPKitchen />
 		{bowl && (
 			<>
 				<SoakBowl position={BOWL} t={t} bubbles={1} />
@@ -278,7 +276,7 @@ const PLANS: Plan[] = [
 		interior: true,
 		focus: [SINK_X, 0.4, -0.8],
 		shadowExtent: 2,
-		cam: {position: [-1.0, 0.88, 0.55], target: [SINK_X + 0.18, 0.55, -0.85], fov: 44, move: 'pushIn', amount: 0.08},
+		cam: {position: [-1.15, 0.95, 0.85], target: [SINK_X + 0.2, 0.62, -0.8], fov: 44, move: 'pushIn', amount: 0.08},
 		captionY: 0.82,
 		labels: [{title: 'Folha por folha', pill: 'Água corrente, os dois lados', color: 'solucao', at: 27.5}],
 		Scene: ({t, T}) => {
@@ -286,8 +284,8 @@ const PLANS: Plan[] = [
 			return (
 				<>
 					<KitchenSet t={T} faucet={1} />
-					<C2 who="mae" expression="neutro" pose={{...pose2D('stand'), armL: [72, 18 + Math.sin(T * 8) * 10], armR: [40, 60]}} position={[SINK_X + 0.32, 0, -0.72]} turn={-0.6} light={-1} blink={blinkAt(T, 5)} shadowYaw={200} />
-					<LooseLeaf position={[SINK_X, COUNTER_Y + 0.12, -0.98]} rotation={[flip, 0.3, 0.2]} />
+					<Person3D look={LOOKS.mae} pose={{...POSES3.wash, sL: [25 + Math.sin(T * 8) * 6, 6], sR: [25 - Math.sin(T * 8) * 6, -2]}} position={[SINK_X + 0.24, 0, -0.66]} rotation={[0, -1.7, 0]} scale={0.6} blink={blinkAt(T, 5)} />
+					<LooseLeaf position={[SINK_X + 0.04, COUNTER_Y + 0.08, -0.92]} rotation={[flip, 0.3, 0.2]} />
 				</>
 			);
 		},
@@ -436,7 +434,7 @@ const PLANS: Plan[] = [
 					<circleGeometry args={[0.55, 40]} />
 					<meshStandardMaterial color="#7A5232" roughness={1} />
 				</mesh>
-				<C2 who="nina" expression="feliz" pose={{...pose2D('sit'), armR: [40 + Math.sin(t * 6) * 15, 30], armL: [30, 20]}} position={[0.4, 0, 1.7]} light={-1} blink={blinkAt(T, 4)} shadowYaw={-45} />
+				<Person3D look={LOOKS.nina} pose={{...POSES3.sit, sR: [60 + Math.sin(t * 6) * 12, 10], sL: [55 - Math.sin(t * 6) * 10, 14]}} position={[0.4, 0, 1.6]} rotation={[0, 0.2, 0]} scale={0.6} blink={blinkAt(T, 4)} />
 			</>
 		),
 	},
@@ -459,12 +457,20 @@ const PLANS: Plan[] = [
 						<circleGeometry args={[0.55, 40]} />
 						<meshStandardMaterial color="#7A5232" roughness={1} />
 					</mesh>
-					<C2 who="nina" expression="neutro" pose={{...pose2D('sit'), armR: [40 - 15 * up, 30 + 120 * up], armL: [30, 20]}} position={[0.4, 0, 1.7]} light={-1} blink={blinkAt(T, 4)} shadowYaw={-45} />
-					{/* foco: o ovo na ponta dos dedos (único vermelho da cena) */}
-					<group position={[0.4 + 0.115 - 0.08 * up, 0.17 + 0.2 * up, 1.74]}>
-						<Egg r={0.012} ink={false} />
-						<FocusRing r={0.03} s={sr(T, 55.9, 56.2)} />
-					</group>
+					<Person3D
+						look={LOOKS.nina}
+						pose={mixPose(POSES3.sit, POSES3.handToMouth, up)}
+						position={[0.4, 0, 1.6]}
+						rotation={[0, 0.2, 0]}
+						scale={0.6}
+						blink={blinkAt(T, 4)}
+						hold={
+							<group position={[0, 0, 0.03]}>
+								<Egg r={0.022} ink={false} />
+								<FocusRing r={0.055} s={sr(T, 55.9, 56.2)} />
+							</group>
+						}
+					/>
 				</>
 			);
 		},
@@ -478,14 +484,17 @@ const PLANS: Plan[] = [
 		interior: true,
 		focus: [SINK_X, 0.4, -0.8],
 		shadowExtent: 2,
-		cam: {position: [-1.0, 0.8, 0.5], target: [SINK_X + 0.15, 0.5, -0.85], fov: 44, move: 'pushIn', amount: 0.06},
+		cam: {position: [-1.1, 0.85, 0.75], target: [SINK_X + 0.2, 0.55, -0.8], fov: 44, move: 'pushIn', amount: 0.06},
 		captionY: 0.82,
 		labels: [{title: 'Mão lavada', color: 'solucao', at: 59.6}],
 		icons: [{kind: 'check', at: 59.7, x: 0.72, y: 0.3}],
 		Scene: ({T}) => (
 			<>
 				<KitchenSet t={T} faucet={1} />
-				<C2 who="nina" expression="feliz" pose={{...pose2D('stand'), armL: [70, 25 + Math.sin(T * 10) * 15], armR: [45, 40 + Math.sin(T * 10 + 1) * 15]}} position={[SINK_X + 0.26, 0, -0.74]} turn={-0.6} light={-1} blink={blinkAt(T, 4)} shadowYaw={200} />
+				<mesh position={[SINK_X + 0.22, 0.075, -0.68]} material={makePlainMaterial('#B9875A', 0.6)} castShadow receiveShadow>
+					<boxGeometry args={[0.2, 0.15, 0.16]} />
+				</mesh>
+				<Person3D look={LOOKS.nina} pose={{...POSES3.hands, sL: [30, 4 + Math.sin(T * 10) * 6], sR: [30, 4 - Math.sin(T * 10 + 1) * 6]}} position={[SINK_X + 0.22, 0.15, -0.68]} rotation={[0, -1.7, 0]} scale={0.6} blink={blinkAt(T, 4)} />
 			</>
 		),
 	},
@@ -498,14 +507,14 @@ const PLANS: Plan[] = [
 		interior: true,
 		focus: [0, 0.4, 0.3],
 		shadowExtent: 2,
-		cam: {position: [0.05, 0.55, 1.35], target: [0.0, 0.5, 0.4], fov: 42},
+		cam: {position: [0.05, 0.5, 1.8], target: [0.0, 0.42, 0.5], fov: 42},
 		captionY: 0.82,
 		labels: [{title: 'Unha curta', color: 'solucao', at: 60.7}],
 		icons: [{kind: 'check', at: 60.85, x: 0.72, y: 0.3}],
 		Scene: ({T}) => (
 			<>
 				<KitchenSet t={T} />
-				<C2 who="nina" expression="feliz" pose="armsUp" position={[0.0, 0, 0.55]} light={-1} blink={blinkAt(T, 4)} />
+				<Person3D look={LOOKS.nina} pose={POSES3.armsUp} position={[0.0, 0, 0.55]} scale={0.6} blink={blinkAt(T, 4)} />
 			</>
 		),
 	},
@@ -518,15 +527,15 @@ const PLANS: Plan[] = [
 		interior: true,
 		focus: [SINK_X, 0.4, -0.8],
 		shadowExtent: 2,
-		cam: {position: [-1.0, 0.88, 0.55], target: [SINK_X + 0.18, 0.55, -0.85], fov: 44, move: 'pushIn', amount: 0.06},
+		cam: {position: [-1.15, 0.95, 0.85], target: [SINK_X + 0.2, 0.62, -0.8], fov: 44, move: 'pushIn', amount: 0.06},
 		captionY: 0.82,
 		labels: [{title: 'Folha por folha', color: 'solucao', at: 61.85}],
 		icons: [{kind: 'check', at: 63.2, x: 0.72, y: 0.3}],
 		Scene: ({T}) => (
 			<>
 				<KitchenSet t={T} faucet={1} />
-				<C2 who="mae" expression="feliz" pose={{...pose2D('stand'), armL: [72, 18 + Math.sin(T * 8) * 10], armR: [40, 60]}} position={[SINK_X + 0.32, 0, -0.72]} turn={-0.6} light={-1} blink={blinkAt(T, 5)} shadowYaw={200} />
-				<LooseLeaf position={[SINK_X, COUNTER_Y + 0.12, -0.98]} rotation={[Math.sin(T * 4) * 1.2, 0.3, 0.2]} />
+				<Person3D look={LOOKS.mae} pose={{...POSES3.wash, sL: [25 + Math.sin(T * 8) * 6, 6], sR: [25 - Math.sin(T * 8) * 6, -2]}} position={[SINK_X + 0.24, 0, -0.66]} rotation={[0, -1.7, 0]} scale={0.6} blink={blinkAt(T, 5)} />
+				<LooseLeaf position={[SINK_X + 0.04, COUNTER_Y + 0.08, -0.92]} rotation={[Math.sin(T * 4) * 1.2, 0.3, 0.2]} />
 			</>
 		),
 	},
@@ -570,7 +579,7 @@ const PLANS: Plan[] = [
 			return (
 				<>
 					<KitchenSet t={T} />
-					<C2 who="ze" expression="feliz" pose={T < 68.8 ? 'point' : 'wave'} t={t} position={[0.3, 0, 0.55]} turn={-0.3} light={-1} mouthOpen={talk(T, 67.0, 69.5)} blink={blinkAt(T, 3)} />
+					<Person3D look={LOOKS.ze} pose={T < 68.8 ? POSES3.point : {...POSES3.wave, sR: [10, 150 + Math.sin(t * 9) * 12]}} position={[0.3, 0, 0.55]} rotation={[0, -0.3, 0]} scale={0.6} mouth={talk(T, 67.0, 69.5)} blink={blinkAt(T, 3)} />
 				</>
 			);
 		},
@@ -594,7 +603,9 @@ const PlanView: React.FC<{plan: Plan}> = ({plan}) => {
 			<ThreeCanvas width={width} height={height} shadows={{enabled: true, type: THREE.PCFShadowMap}} dpr={1} gl={{antialias: false}}>
 				<CameraRig shots={shots} shakes={shakes} />
 				<Lighting preset={plan.light} focus={plan.focus ?? [0, 0, 0]} shadowExtent={plan.shadowExtent ?? 6} sunAzimuth={plan.sun?.az} sunElevation={plan.sun?.el} interior={!!plan.interior} bloom={plan.bloom} />
-				<plan.Scene t={t} T={T} />
+				<InkContext.Provider value={false}>
+					<plan.Scene t={t} T={T} />
+				</InkContext.Provider>
 			</ThreeCanvas>
 		</AbsoluteFill>
 	);
