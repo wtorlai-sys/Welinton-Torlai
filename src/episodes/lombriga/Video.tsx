@@ -2,7 +2,7 @@
 // 70,7 s cronometrados pela narração (ElevenLabs, voz Jonas). Cada plano = <Sequence> com set + luz +
 // câmera; título/pílula/ícones/legenda/áudio são camadas globais. Tudo dirigido por frame.
 import React, {createContext, useContext, useEffect, useState} from 'react';
-import {AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import * as THREE from 'three';
 import {Lighting, LightingPreset} from '../../components/Lighting';
@@ -590,21 +590,25 @@ const PLANS: Plan[] = [
 /* Composição                                                          */
 /* ------------------------------------------------------------------ */
 
-const PlanView: React.FC<{plan: Plan}> = ({plan}) => {
+/** Um único ThreeCanvas para o vídeo todo: trocar de canvas a cada corte gerava quadros em mosaico no render. */
+const Stage: React.FC<{plan: Plan; index: number}> = ({plan, index}) => {
 	const frame = useCurrentFrame();
 	const {fps, width, height} = useVideoConfig();
-	const t = frame / fps;
-	const T = plan.start + t;
-	const dur = Math.round((plan.end - plan.start) * fps);
-	const shots: Shot[] = [{from: 0, durationInFrames: dur, ...plan.cam} as Shot];
-	const shakes: Shake[] = (plan.shakes ?? []).map((s, i) => ({frame: Math.round((s.at - plan.start) * fps), duration: 8, intensity: s.intensity ?? 0.03, seed: i + 3}));
+	const from = Math.round(plan.start * fps);
+	const t = (frame - from) / fps;
+	const T = frame / fps;
+	const dur = Math.max(1, Math.round((plan.end - plan.start) * fps));
+	const shots: Shot[] = [{from, durationInFrames: dur, ...plan.cam} as Shot];
+	const shakes: Shake[] = (plan.shakes ?? []).map((s, i) => ({frame: Math.round(s.at * fps), duration: 8, intensity: s.intensity ?? 0.03, seed: i + 3}));
 	return (
 		<AbsoluteFill style={{backgroundColor: PALETTE.skyHorizon}}>
 			<ThreeCanvas width={width} height={height} shadows={{enabled: true, type: THREE.PCFShadowMap}} dpr={1} gl={{antialias: false}}>
 				<CameraRig shots={shots} shakes={shakes} />
 				<Lighting preset={plan.light} focus={plan.focus ?? [0, 0, 0]} shadowExtent={plan.shadowExtent ?? 6} sunAzimuth={plan.sun?.az} sunElevation={plan.sun?.el} interior={!!plan.interior} bloom={plan.bloom} />
 				<InkContext.Provider value={false}>
-					<plan.Scene t={t} T={T} />
+					<group key={index}>
+						<plan.Scene t={t} T={T} />
+					</group>
 				</InkContext.Provider>
 			</ThreeCanvas>
 		</AbsoluteFill>
@@ -630,15 +634,7 @@ export const LombrigaVideo: React.FC = () => {
 	return (
 		<WordsCtx.Provider value={words}>
 			<AbsoluteFill style={{backgroundColor: '#000'}}>
-				{PLANS.map((p, i) => {
-					const from = Math.round(p.start * fps);
-					const to = Math.round(p.end * fps);
-					return (
-						<Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)} name={`Plano ${i + 1}`}>
-							<PlanView plan={p} />
-						</Sequence>
-					);
-				})}
+				<Stage plan={plan} index={PLANS.indexOf(plan)} />
 				{label && <TopLabel key={label.at} t={T} label={label} />}
 				<AbsoluteFill style={{pointerEvents: 'none'}}>
 					{(plan.icons ?? []).map((c, i) => (

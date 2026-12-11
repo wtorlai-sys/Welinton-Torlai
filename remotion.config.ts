@@ -3,7 +3,7 @@ import {Config} from '@remotion/cli/config';
 // Mesmo setup de render do projeto "o-custo-de-cada-clique".
 Config.setChromiumOpenGlRenderer('swangle'); // troque para 'angle' numa máquina com GPU
 Config.setBrowserExecutable('/opt/pw-browsers/chromium');
-Config.setConcurrency(4);
+Config.setConcurrency(1); // >1 aba gerou quadros em mosaico (página inteira repetida) com swangle
 
 // STYLE_GUIDE §1: H.264, CRF 16-18.
 Config.setCodec('h264');
