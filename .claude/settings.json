@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/cfo-pessoal/data/**)",
+      "Read(./cfo-pessoal/data/**)",
+      "Read(/cfo-pessoal/.env)",
+      "Read(./cfo-pessoal/.env)",
+      "Read(~/.config/cfo-pessoal/**)",
+      "Edit(/cfo-pessoal/data/**)",
+      "Edit(./cfo-pessoal/data/**)",
+      "Edit(/cfo-pessoal/.env)",
+      "Edit(~/.config/cfo-pessoal/**)",
+      "Bash(cat ~/.config/cfo-pessoal:*)",
+      "Bash(cat cfo-pessoal/.env:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ]
+  }
+}
