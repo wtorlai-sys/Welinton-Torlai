@@ -1,0 +1,30 @@
+{
+ "style": "Stylized semi-realistic 3D medical illustration, clean smooth surfaces, soft subsurface scattering skin with subtle pores, glossy mirror-steel instruments, soft large studio key light from upper left, cool fill, warm rim light, soft shadows, shallow depth of field, seamless infinite studio background gradient teal-mint (#8EDBD0) to ice-blue (#EAF7FA) brighter in the center, vertical 9:16, subject in the center column, clean and satisfying, no gore, no blood, no text, no watermark.",
+ "A": "Same eye, skin, iris and eyelid as the reference image of the young woman (hazel-green iris, light-medium skin, natural lashes, thin brown eyebrow).",
+ "B": "Same deep-set elderly eye with cloudy cataract and blue surgical drape as the reference image; no identifiable face.",
+ "scenes": {
+  "01": ["A", "Extreme macro close-up of the eye looking forward, a light daylight-blue soft contact lens sitting slightly high on the iris, its edge already sliding up toward the upper eyelid, wet glint on the lens edge, eye slightly pink."],
+  "02": ["A", "Macro 3/4 view of the eye, a thin glossy transparent film visible over the white of the eye catching a soft specular highlight, tiny tear at the inner corner."],
+  "03": ["", "Clean lateral cross-section diagram of a human eyeball and upper eyelid, side view, floating on the studio background: white sclera, clear dome cornea, eyelid layers (skin, red muscle, tarsal plate), and the conjunctiva drawn as a thin translucent glowing pink membrane that covers the white of the eye, folds back at the top under the eyelid forming a small pocket, and lines the inner eyelid. Educational anatomy model look, clean, no labels."],
+  "06": ["", "Medium shot of a young woman's hands with short unpainted nails rubbing white soap foam under a clear stream of tap water, floating chrome faucet on the studio background."],
+  "07": ["A", "Macro from slightly above: the open eye looking up, a small milky-white saline dropper bottle tilted above it, one clear drop forming at the tip."],
+  "08": ["A", "Macro of the eye looking strongly downward, upper eyelid raised, the blue edge of a folded soft contact lens peeking out from under the upper eyelid on the white of the eye."],
+  "09": ["A", "Macro of the eye gently closed, an index fingertip with short natural nail resting on the closed upper eyelid; a soft circular see-through window in the eyelid skin reveals a light-blue contact lens underneath."],
+  "10": ["A", "Macro of the open eye looking up, a light-blue soft contact lens resting on the lower white of the eye, thumb and index fingertip approaching from the lower right to pinch it."],
+  "11": ["A", "Macro: blue nitrile gloved doctor fingers (#5B8DEF) holding the upper eyelashes, a cotton swab resting horizontally on the upper eyelid, about to flip the eyelid; calm clinical mood."],
+  "12": ["B", "Macro of the closed deep-set eye inside the oval opening of the blue surgical drape, dim light, a round surgical lamp softly glowing at the top edge of frame."],
+  "13": ["B", "Macro of the open eye with pale-blue iris and cloudy whitish cataract behind the pupil, cool overhead surgical light, empty space at the top-left."],
+  "14": ["B", "Macro of the open eye, blue nitrile gloved fingers with fine steel tweezers; from under the upper eyelid fold a small bluish clump of stuck-together thin contact lenses coated in clear glossy mucus is emerging. Strange, clean, not gross."],
+  "15": ["", "A small bluish clump of stuck-together thin soft contact lenses glistening with clear mucus, resting on a polished steel kidney tray floating on the studio background, empty space at the top center."],
+  "16": ["B", "Macro: the upper eyelid gently everted, blue gloved hand holding fine steel tweezers lifting out a single thin light-blue contact lens, a steel tray at the lower edge of frame with a few lenses on it."],
+  "17": ["", "Studio diagram: a long clean horizontal white timeline ruler with soft tick marks floating on the studio background, a few light-blue contact lenses falling onto it from above in a line, empty space at the top."],
+  "18": ["B", "Macro of the calm open eye, no redness; a soft circular see-through window in the upper eyelid skin reveals a hidden bluish clump of contact lenses tucked in the fold above the eye."]
+ },
+ "wave2": {
+  "04": ["03", "Same cross-section diagram as the reference. The small fold pocket at the top, under the eyelid, glows softly; a tiny glowing sphere rests at its closed end. Slightly closer framing on the pocket."],
+  "05": ["03", "Same cross-section diagram as the reference. A light-blue soft contact lens, folded in half, sits at the very bottom of the closed fold pocket under the eyelid."],
+  "19": ["03", "Two side-by-side cross-section diagrams in the same style as the reference: left a shallow eye with a small fold pocket under the eyelid; right a deep-set eye with a larger, deeper pocket holding a small stack of thin light-blue lenses. Neutral, no arrows, no labels."],
+  "20": ["01", "Same eye and framing as the reference, no contact lens visible, translucent ghost fingers (50% opacity) tugging the lower eyelid, the white of the eye slightly red."],
+  "21": ["01", "Exact same framing, lighting and eye as the reference but WITHOUT any contact lens, the white of the eye slightly pink, calm, looking at the camera."]
+ }
+}
