@@ -75,7 +75,7 @@ Outros títulos vistos sem ID confiável: "¿Qué pasa si pisas un clavo?", "Qu�
 - **Séries possíveis:** "Como os médicos tiram…" (corpo estranho), "O que acontece se…" (ato cotidiano extremo), "Por dentro de…" (procedimento visto de dentro), "Bicho vs corpo" (picadas, mordidas, parasitas), "Antes de existir…" (história dos objetos), "Quanto aguenta…" (limites do corpo: calor, frio, pressão, força G).
 - **Adaptação BR:** temas com vivência brasileira — pesca (anzol), praia (água-viva, ouriço), interior (carrapato, bicho-de-pé, escorpião), calor extremo, dengue, comida de rua, cirurgias comuns no SUS (catarata, vesícula, pedra no rim).
 - **Pouco explorado pelo perfil (observado nos títulos):** procedimentos odontológicos, transformações em tempo-lapso (cicatrização, osso consolidando), "objetos por dentro" (como funciona uma panela de pressão, um airbag), comparações de escala com personagem inteiro.
-- **Diferencial nosso:** a referência quase não tem personagem de corpo inteiro (só partes do corpo e mãos). Ter **personagens low poly que andam, reagem e sofrem a ação** é uma identidade própria, não uma cópia.
+- **Diferencial nosso (v2):** mesmo visual de gênero (macro clínico 3D), mas com **consistência rígida do paciente entre planos**, **mergulhos animados** entre escalas, cartões de dado e paleta própria (verde-água em vez de azul-céu). A v1 (low poly com personagens) foi aposentada em 14/12/2026 por decisão do usuário.
 
 ## 6. Fontes
 - Snippets de busca dos posts listados acima (URLs no formato `https://www.tiktok.com/@homosapienstv/video/<ID>`).

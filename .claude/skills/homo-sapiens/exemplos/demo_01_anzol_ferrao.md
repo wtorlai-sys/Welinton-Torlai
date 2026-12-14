@@ -1,5 +1,7 @@
 # Demonstração da skill — Episódio piloto "Anzol no dedo → ferrão de abelha"
 
+> ⚠️ **Feito no visual v1 (low poly com Zé e Dra. Lia), aposentado em 14/12/2026.** Roteiro, verificação e estrutura continuam válidos como padrão; storyboard e prompts precisam ser refeitos no estilo Macro Clínico HS (`visual/guia_consistencia_visual.md`).
+
 > Teste completo da skill (Fase 12): 5 ideias → escolha → roteiro → verificação → storyboard → prompts → avaliação.
 > As falhas encontradas durante o teste estão na seção 7, com as correções aplicadas nos arquivos da skill.
 

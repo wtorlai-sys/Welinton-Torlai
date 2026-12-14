@@ -20,7 +20,7 @@
 `templates/storyboard.md`. Entregar tabela-resumo + cenas detalhadas.
 
 ## 7. Fichas e assets
-`visual/fichas_personagens.md` + `visual/guia_consistencia_visual.md`. Criar/atualizar ficha do episódio. No caminho 3D: modelar/reusar personagens e props antes de animar. No caminho IA: gerar **folha de personagem** (frente, perfil, 3/4, 5 expressões) e usá-la como referência de todas as cenas.
+`visual/fichas_personagens.md` + `visual/guia_consistencia_visual.md`. Criar/atualizar ficha do episódio. Gerar a **folha de referência do paciente** (a parte do corpo em 3 ângulos, com o objeto-chave na escala da ficha) e usá-la em todas as cenas; no caminho 3D, modelar/reusar a parte do corpo e o kit de instrumentos antes de animar.
 
 ## 8. Prompts e animação
 `templates/prompts_animacao.md`. Produzir na ordem: cena 1 (thumbnail/gancho) → cenas de clímax → resto. Revisar cada cena contra a ficha.

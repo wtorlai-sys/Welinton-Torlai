@@ -1,66 +1,72 @@
-# Fichas visuais — elenco e ambientes recorrentes
+# Fichas visuais — paciente, profissional, instrumentos e ambientes
 
-> Antes de produzir qualquer cena, copie para o storyboard a ficha de cada personagem e ambiente usados.
-> Personagens novos: criar ficha com os mesmos campos **antes** de gerar a 1ª cena. Mudança de figurino = editar a ficha, nunca improvisar na cena.
+> **v2 (14/12/2026):** estilo "Macro Clínico HS" (ver `guia_consistencia_visual.md`). O protagonista é a **parte do corpo**; não há elenco de corpo inteiro.
+> Antes de produzir qualquer cena, preencha a **ficha do episódio** e cole os blocos abaixo, literalmente, em todos os prompts.
 
-## Bloco de estilo (colar no início de TODO prompt de geração)
+## Bloco de estilo (início de TODO prompt de geração)
 ```
-STYLE: stylized low poly 3D, flat-shaded visible facets, subtle bevels on silhouette edges,
-premium studio render, soft ambient occlusion, warm key light from upper left, cool fill,
-warm rim light, soft contact shadows, shallow depth of field, clean vertical 9:16 composition,
-mint-to-cream infinite studio background (#7FD3C7→#E9F6F1) OR low poly world set,
-coral (#FF5A3C) used only on the focus object, no photoreal textures, no text, no watermark
+STYLE: stylized semi-realistic 3D medical illustration, clean smooth surfaces, soft subsurface
+scattering skin with subtle pores, glossy mirror-steel instruments, soft large studio key light
+from upper left, cool fill, warm rim light, soft shadows, shallow depth of field, seamless
+infinite studio background gradient teal-mint (#8EDBD0) to ice-blue (#EAF7FA) brighter in the
+center, vertical 9:16, subject in center column, clean and satisfying, no gore, no text, no watermark
 ```
 
-## Personagem 1 — ZÉ (o homem comum; é "você" na história)
-| Campo | Valor |
-|---|---|
-| Função | Vive a situação. Reage com expressões grandes e corporais. |
-| Corpo | 1,75 m, 5 cabeças, levemente barrigudo, ombros arredondados |
-| Pele | `#D9A27A` (luz) / `#B07B57` (sombra) |
-| Cabelo | Curto, castanho-escuro `#3A2A22`, topete facetado de 4 blocos; bigode pequeno |
-| Rosto | Olhos = 2 ovais pretos facetados com 1 brilho; sobrancelhas = 2 prismas grossos móveis; boca = forma trocável (neutra, "O", dentes, careta) |
-| Roupa fixa | Camiseta amarela-mostarda `#F2B632`, bermuda jeans `#3F6FB5`, chinelo azul `#2E4A7A`; boné verde-água `#2BA59B` (opcional por episódio) |
-| Expressões | neutro · curioso (sobrancelha) · dor (olhos fechados, dentes) · susto (olhos grandes, boca O) · alívio (ombros caem, sorriso) |
-| Prompt | `ZE: low poly adult man, 5 heads tall, slightly chubby, tan skin #D9A27A, short dark-brown blocky hair, small mustache, simple black oval eyes, thick prism eyebrows, mustard-yellow t-shirt, blue denim shorts, blue flip-flops` |
-
-## Personagem 2 — DRA. LIA (profissional de saúde)
-> Na narração, referir-se a ela no feminino ("a médica", "ela"). Se o episódio usar outro profissional, criar ficha e ajustar a narração.
-
-| Campo | Valor |
-|---|---|
-| Função | Executa o procedimento correto. Gestos precisos, calmos. |
-| Corpo | 1,68 m, 5 cabeças, postura ereta |
-| Pele | `#8A5A3C` / `#6B4430` |
-| Cabelo | Coque alto preto `#1C1614`, facetado |
-| Rosto | Mesmo sistema do Zé; óculos de armação fina verde-água |
-| Roupa fixa | Pijama cirúrgico verde-água `#2BA59B`, jaleco branco quente `#FFF6E8` (só em consultório), luvas azuis `#5B8DEF` |
-| Prompt | `LIA: low poly adult woman doctor, 5 heads tall, dark-brown skin #8A5A3C, black high bun, thin teal glasses, teal scrubs, warm-white lab coat, blue gloves` |
-
-## Personagem 3 — CORPO-DEFESA (glóbulos/células) — figurantes do interior
-- Icosaedros brancos-quentes `#FFF6E8` com 2 olhinhos pretos simples (sem boca). Andam em grupo, "rolando".
-- Bactéria/ameaça: cápsulas roxas `#7A4FD1` facetadas, sem rosto.
-
-## Fauna (banco de bichos — reutilizar sempre a mesma ficha)
-| Bicho | Ficha | Prompt |
+## Ficha 1: PACIENTE (uma por episódio, obrigatória)
+| Campo | Exemplo | Por quê |
 |---|---|---|
-| ABELHA (abelha-melífera) | Corpo em 3 segmentos facetados, listras ocre `#E8B23A` / marrom `#4A3426`, asas translúcidas facetadas, olhos pretos grandes, sem boca; ferrão coral só quando for o foco. Tamanho em cena: 1,5 cm (mundo); 3x nos macros. | `BEE: low poly honeybee, three faceted body segments, ochre #E8B23A and brown #4A3426 stripes, translucent faceted wings, big black eyes, no mouth` |
+| Parte do corpo protagonista | dedão do pé direito | Âncora de todos os macros |
+| Sexo / faixa etária | homem, ~35 anos | Formato e textura da pele |
+| Tom de pele | pardo médio `#C68A62` (luz) / `#9E6A48` (sombra) | Igual em todos os planos |
+| Traços fixos | unha larga e curta, pele do pé seca nas bordas | Evita o modelo "mudar" de plano para plano |
+| Acessórios | nenhum / brinco / aliança... | Continuidade |
+| Lado e ponto exato | **lado de dentro** da unha (lado do outro dedo) | Erro clássico de continuidade |
+| Expressão (quando aparecer o rosto) | contida: piscar, franzir, alívio | Tom sério e didático |
+| Bloco de prompt | `PATIENT: adult man about 35, medium-tan skin #C68A62, RIGHT big toe, short wide toenail, ingrown on the inner edge` | Copiar igual em todos os prompts |
 
-## Ambientes recorrentes
+## Ficha 2: PROFISSIONAL (fixa da operação)
+- Só **mãos e punhos**: luvas de nitrilo azul `#5B8DEF`, punho de jaleco branco `#F5F5F2`. Sem rosto, sem aliança, sem relógio.
+- Gestos calmos e precisos; entram sempre pela **direita** ou por **baixo**.
+- Bloco: `DOCTOR HANDS: steady hands in matte blue nitrile gloves (#5B8DEF), white lab-coat cuffs, entering from the right`
+
+## Ficha 3: KIT DE INSTRUMENTOS (reutilizar o mesmo modelo em todos os vídeos)
+| Instrumento | Aparência |
+|---|---|
+| Seringa | Corpo translúcido, graduação preta legível, êmbolo cinza, agulha fina |
+| Pinça | Aço espelhado, pontas finas, serrilhado sutil |
+| Bisturi | Cabo de aço com textura, lâmina curva n.º 15 |
+| Otoscópio/endoscópio | Ponta cônica cinza-grafite com anel de luz branca |
+| Aspirador | Cânula de aço fina, ponta arredondada |
+| Cotonete | Haste de madeira clara, algodão branco |
+| Frasco conta-gotas | Plástico branco-leitoso, tampa branca |
+
+## Ficha 4: FIGURANTES DO INTERIOR
+- Células de defesa: esferas branco-perolado `#F7F3EC` com superfície rugosa ("pipoca"), movem-se em enxame.
+- Bactérias: bastonetes verde-oliva `#7FA650` (ou roxos, um tipo por vídeo).
+- Corpos estranhos (farpa, espinha, pedra): textura realista simplificada, sempre na escala da ficha do episódio.
+
+## Fauna (quando um bicho entra no corpo)
+| Bicho | Ficha |
+|---|---|
+| Inseto genérico | Quitina marrom brilhante, patas finas articuladas, proporções corretas, sem rosto. Tamanho fixo na ficha do episódio |
+| Abelha-melífera | Pelos curtos ocre/marrom, asas translúcidas com nervuras, ferrão serrilhado visível em macro |
+
+## Ambientes (escalas)
 | Ambiente | Ficha |
 |---|---|
-| **Estúdio HS** | Infinito verde-água → creme, chão reflete 10%, sombra de contato. Para macro e diagramas. |
-| **Interior do corpo** | Túnel/corte em camadas (ver paleta de anatomia), fog rosado, rim azul. |
-| **Consultório HS** | Paredes creme, maca verde-água, luminária redonda, armário com 3 frascos. Janela com luz quente. |
-| **Mundo — beira d'água** | Píer de madeira facetado, rio verde, margem com capim, céu de fim de tarde. |
-| **Mundo — quintal** | Grama, varal, muro baixo, mangueira enrolada, céu azul-claro. |
+| **Estúdio HS** | Infinito verde-água → azul-gelo, sem horizonte, sombra de contato suave |
+| **POV interno** | Túnel de mucosa, cone de luz do instrumento, vinheta escura |
+| **Corte anatômico** | Fatia frontal com as cores de livro do guia §2, sobre o fundo do estúdio |
+| **Diagrama** | Corte + elementos emissivos (raios de luz, setas de fluxo animadas) |
 
-## Ficha de episódio (preencher por vídeo)
+## Ficha de episódio (preencher para cada vídeo)
 ```
 EPISÓDIO: ___
-Personagens: ZÉ (figurino: ___ ) | LIA | outros: ___
-Lado/ponto da lesão: ___ (ex.: indicador direito, falange do meio)
-Objeto-chave (coral): ___  escala nos macros: ___x
-Ambientes: ___ / ___ / Estúdio HS / Interior
+PACIENTE: (bloco completo da Ficha 1)
+Lado/ponto exato: ___
+Objeto-chave: ___   escala nos macros: ___x   (igual em todos os planos)
+Instrumentos usados: ___ (do kit)
+Escalas usadas: contexto / macro / POV / corte / diagrama
 Estado da lesão por bloco: ___ → ___ → ___
+Narração: profissional referido como "o médico", "a médica" ou "o profissional" (combinar com as mãos/ficha)
 ```

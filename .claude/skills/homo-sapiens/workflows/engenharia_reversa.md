@@ -25,4 +25,4 @@ Para cada vídeo, preencha as seções de `research/analise_video_01.md`: ficha 
 Atualize a matriz de presença (padrão em 3 / em 2 / exclusivo). Só promova algo a "padrão" se aparecer em todas as referências analisadas. Separe sempre hipótese de evidência.
 
 ## 5. Atualização do DNA
-Mudanças no DNA exigem: evidência em ≥ 2 referências **e** compatibilidade com a identidade própria (low poly + personagens). Registre a mudança com data no fim de `dna_criativo.md`.
+Mudanças no DNA exigem: evidência em ≥ 2 referências **e** compatibilidade com a identidade v2 (macro clínico + diferenciais do guia §0). Registre a mudança com data no fim de `dna_criativo.md`.

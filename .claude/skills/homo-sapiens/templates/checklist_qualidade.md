@@ -21,22 +21,24 @@ Marque cada item com ✔ / ✘ / n.a. e escreva a correção de todo ✘ antes d
 - [ ] Zero frase genérica, repetida ou artificial (ler em voz alta)
 - [ ] Afirmações de saúde qualificadas; diz quando procurar profissional
 - [ ] Nada que funcione como tutorial perigoso
-- [ ] Gênero/número na narração batem com o elenco ("a médica… ela" se for a Dra. Lia)
+- [ ] Gênero/número na narração batem com a ficha ("o médico" / "a médica" / "o profissional")
 
 ## C. Storyboard e animação
 - [ ] Quadro 1 = imagem-clímax com movimento
-- [ ] Toda cena tem ação de personagem/objeto (não é slide com zoom)
-- [ ] Alternância de escalas (mundo/macro/interior)
+- [ ] Toda cena tem ação (ferramenta, tecido, fluido ou objeto mudando de estado), não slide com zoom
+- [ ] Alternância de escalas (contexto/macro/POV/corte/diagrama)
 - [ ] Narração e imagem sincronizadas na mesma frase
 - [ ] Ferramentas entram pela direita/baixo
 - [ ] Mergulho ≤ 2×; demais transições = corte seco
 - [ ] Último plano rima com o primeiro
 
 ## D. Consistência visual (guia)
-- [ ] Low poly facetado em tudo; nenhum asset realista misturado
-- [ ] Personagens iguais à ficha em todas as cenas
+- [ ] Estilo Macro Clínico HS em tudo (3D estilizado-realista; nada de foto real, low poly ou cartoon)
+- [ ] Fundo verde-água → azul-gelo (nunca o azul-céu das referências) e sem marca d'água imitando a deles
+- [ ] Paciente idêntico à ficha em todas as cenas (formato, pele, acessório, lado)
 - [ ] Lado da lesão e escala do objeto-chave constantes
-- [ ] Coral só no objeto-foco da frase; se o foco é a ameaça, só roxo (um foco por plano)
+- [ ] Coral só na palavra-foco da legenda e nos números; nenhum objeto pintado de coral
+- [ ] Sem gore; secreções "satisfatórias", não repulsivas
 - [ ] Preset de luz Estúdio HS (ou variação justificada)
 - [ ] Sombra de contato; nada flutua
 

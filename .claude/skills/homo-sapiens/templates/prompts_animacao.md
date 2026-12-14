@@ -4,23 +4,24 @@ Os prompts servem a dois caminhos de produção. Escreva sempre as duas partes.
 
 | Caminho | Quando | Ferramenta |
 |---|---|---|
-| **A. 3D de verdade** (preferido) | Personagens recorrentes, continuidade crítica, ações precisas | Blender (low poly + rig simples) ou Three.js/R3F (Remotion) |
-| **B. Geração por IA (imagem → vídeo)** | Planos difíceis (fluido, multidão de células), protótipo rápido | Gerador de imagem para o quadro-chave + gerador de vídeo image-to-video |
+| **A. Geração por IA (imagem → vídeo)** (padrão na v2) | Quase todas as cenas: macro, POV, corte, fluidos | Gerador de imagem para o quadro-chave + gerador de vídeo image-to-video |
+| **B. 3D de verdade** | Cenas que exigem precisão total (diagramas, contagens, rima final idêntica) | Blender ou Three.js/R3F (Remotion) com modelos semi-realistas |
 
-No caminho B, **sempre** gere primeiro um quadro-chave a partir da ficha do personagem (referência visual fixa) e anime a partir dele. Nunca gere vídeo só por texto para cenas com personagem recorrente — a consistência quebra (a própria referência mostra isso: objetos mudam de tamanho entre planos).
+No caminho A, **sempre**: (1) gere primeiro uma **folha de referência do paciente** (a parte do corpo em 3 ângulos, com o objeto-chave na escala da ficha); (2) gere o quadro-chave de cada cena usando essa folha como referência; (3) só então anime (image-to-video). Nunca gere vídeo só por texto: a consistência quebra (nas referências, objetos mudam de tamanho entre planos).
 
 ## Estrutura do prompt de geração (inglês — os geradores respondem melhor)
 ```
 [STYLE BLOCK — copiar de visual/fichas_personagens.md]
-[CHARACTER BLOCK — copiar da ficha, com expressão da cena]
-SCENE: <ambiente da ficha>, <o que está no quadro>, focus object in coral #FF5A3C: <objeto>
+[PATIENT BLOCK + DOCTOR HANDS — copiar da ficha do episódio]
+SCENE: <escala: context | macro | inner POV | cross-section | diagram>, <o que está no quadro>, focus object: <objeto, escala da ficha>
 ACTION (in order): <verbo 1> → <verbo 2> → <verbo 3>, <duração total>s
 CAMERA: <tipo de plano>, <movimento de→para>, <FOV/lente>, eased
 LIGHT: Studio HS preset | <variação>
 FX: <partículas/fluido/brilho>
 COMPOSITION: vertical 9:16, subject in center column, keep lower 30% clear for captions
-NEGATIVE: photorealistic, smooth high-poly, skin pores, gore, text, watermark, extra fingers,
-          changing outfit, changing hair, inconsistent object size, camera static
+NEGATIVE: real photograph, raw surgical footage, gore, heavy blood, low poly, cartoon, anime, text,
+          watermark, extra fingers, changing ear/finger shape, wrong side of body,
+          inconsistent object size, sky-blue background, camera static
 ```
 
 ## Bloco de direção 3D (português — para quem anima/codifica)
@@ -35,6 +36,6 @@ Tempo: <n> quadros a 30 fps
 ## Regras
 - Um prompt por cena, numerado igual ao storyboard.
 - Verbos de ação concretos ("puxa", "gira 90°", "escorre"), nunca "mostra" ou "aparece" sozinhos.
-- Mesma descrição de personagem palavra por palavra em todos os prompts (copiar o bloco, não reescrever).
+- Mesma descrição de paciente palavra por palavra em todos os prompts (copiar o bloco, não reescrever).
 - Duração do clipe gerado = duração da cena + 0,5 s de sobra para o corte.
 - Revisar cada clipe gerado contra o checklist de continuidade antes de aceitar.

@@ -3,16 +3,16 @@
 > Síntese da engenharia reversa (`comparacao_dos_videos.md`) + identidade própria.
 > **Regra mestra:** herdamos a *estrutura* (pergunta, processo, ponte, corte seco). Não herdamos *aparência* nem *conteúdo*.
 
-## 0. Aviso de diferença em relação às referências
-As referências **não são low poly**: são renders 3D estilizados-realistas de partes do corpo isoladas, sem personagens de corpo inteiro. O pedido da operação é **3D low poly com personagens que andam e agem**. Isso é ótimo para originalidade, mas muda a linguagem: perdemos o "realismo nojento" e ganhamos **ação de personagem, humor físico leve e clareza de diagrama**. As regras abaixo compensam essa troca.
+## 0. Decisão de estilo (14/12/2026)
+A v1 deste DNA era low poly com personagens de corpo inteiro. Por decisão do usuário, a v2 fica **próxima do visual das referências**: 3D estilizado-realista de partes do corpo em macro. Para não copiar a identidade exclusiva delas, mudamos a paleta, a assinatura e a montagem (ver `visual/guia_consistencia_visual.md` §0).
 
-## 1. Identidade visual — "Low poly de estúdio"
-- **Geometria low poly facetada** (flat shading, faces visíveis), mas **acabamento premium**: bevel pequeno nas arestas principais, oclusão ambiente, sombras suaves, profundidade de campo leve. Nunca "jogo de 2005".
-- **Personagens 3D de corpo inteiro**, proporção estilizada (~5 cabeças de altura), mãos grandes e legíveis, rosto simples com olhos, sobrancelhas e boca **de geometria** (expressões por troca de forma). Elenco fixo em `visual/fichas_personagens.md`.
-- **Três escalas por vídeo (herdado):** (1) **mundo** — personagem inteiro num cenário low poly; (2) **macro** — a parte do corpo em close, ainda low poly; (3) **interior** — corte anatômico/"por dentro" em estilo diagrama low poly (camadas como fatias de bolo facetadas).
-- **Fundo-assinatura:** cenário real low poly nas cenas de mundo; nas cenas macro/interior, **estúdio infinito verde-água → creme** (não azul-céu).
-- **Cor de foco:** coral `#FF5A3C` só no elemento que a narração está nomeando (a farpa, o ferrão, o anzol). Ver paleta em `visual/guia_consistencia_visual.md`.
-- **9:16, 1080×1920, 30 fps**, assunto na coluna central, nada essencial nos 14% de cima, 20% de baixo e 10% da direita (área segura do Facebook, ver `workflows/adaptacao_facebook.md`).
+## 1. Identidade visual — "Macro Clínico HS"
+- **3D estilizado-realista** ("ilustração médica premium"): pele com SSS e poros sutis, metal espelhado, superfícies limpas, sem gore.
+- **Protagonista = a parte do corpo** de um **paciente fixo por episódio** (ficha). Pessoas só em plano de contexto; profissional = mãos de luva azul.
+- **Cinco escalas** (herdado e ampliado): contexto → macro exterior → POV interno com luz do instrumento → corte anatômico de livro → diagrama do "porquê".
+- **Fundo-assinatura:** estúdio infinito **verde-água → azul-gelo** (`#8EDBD0` → `#EAF7FA`), não o azul-céu das referências.
+- **Coral `#FF5A3C`** só na palavra-foco da legenda e nos números dos cartões de dado.
+- **9:16, 1080×1920, 30 fps**, assunto na coluna central, nada essencial nos 14% de cima, 20% de baixo e 10% da direita.
 
 ## 2. Identidade narrativa
 1. **Gancho = pergunta-título + imagem-clímax no quadro 1.** Pergunta em ≤ 12 palavras, ≤ 3 s.
@@ -38,8 +38,8 @@ As referências **não são low poly**: são renders 3D estilizados-realistas de
 **Proibido:** conselho médico de dose/receita, procedimento caseiro arriscado mostrado como tutorial, sensacionalismo que distorça o fato, temas de tragédia real com vítimas identificáveis.
 
 ## 4. Assinaturas Homo Sapiens (o que nos diferencia)
-1. **O "Zé" (homem comum low poly)** sofre a situação no mundo antes de mergulharmos no corpo — a referência não tem isso.
+1. **Paciente consistente:** a mesma orelha, dedo ou olho, na mesma escala, em todos os planos (as referências mudam o modelo entre planos).
 2. **Transição-mergulho:** câmera atravessa a pele por um "portal" de facetas que se abrem (troca de escala animada em 10–15 quadros), em vez de só cortar. Usar no máximo 2× por vídeo.
-3. **Contador/legenda de dado** em cartão low poly (ex.: "2 segundos") quando houver número.
-4. **Paleta verde-água + coral** em vez de azul-céu.
+3. **Contador/legenda de dado** em cartão escuro (ex.: "2 segundos") quando houver número.
+4. **Paleta verde-água/azul-gelo + coral só no texto** em vez de azul-céu.
 5. **Final com rima visual:** o último plano repete o enquadramento do primeiro, já resolvido.

@@ -4,7 +4,7 @@
 1. Narração final aprovada e com tempos por frase (estimados a 3 palavras/s, ou reais do ElevenLabs).
 2. Ficha de episódio preenchida (`visual/fichas_personagens.md`).
 3. Regra: **1 frase (ou meia frase longa) = 1 cena**. Cena de 1,5–4 s; até 6 s só se houver ação contínua (gesto delicado, transformação).
-4. Escalas: alternar mundo / macro / interior a cada 2–3 cenas. Nunca 3 cenas seguidas na mesma escala e mesmo ângulo.
+4. Escalas: alternar contexto / macro / POV / corte / diagrama a cada 2–3 cenas. Nunca 3 cenas seguidas na mesma escala e mesmo ângulo.
 5. Cada cena precisa de: **ação** (algo muda de estado), **movimento de câmera** e **função narrativa**.
 
 ## Campos obrigatórios por cena
@@ -13,9 +13,9 @@
 Narração: "trecho exato"
 Função narrativa: (gancho / resposta / passo N / ponte / virada / clímax / fecho)
 Na tela: (o que o espectador vê, em 1–2 frases)
-Personagens: (nome + expressão + figurino conforme ficha)
+Paciente/mãos: (conforme ficha do episódio: lado, estado da lesão, expressão se aparecer o rosto)
 Ambiente: (ficha)
-Objetos: (com escala e cor; marcar o foco coral)
+Objetos: (com escala da ficha; marcar o objeto-foco)
 Ação dos personagens: (verbos, em ordem, com quadro aproximado: "0–15f: ... 15–40f: ...")
 Movimento de câmera: (tipo, de→para, easing, FOV)
 Movimento dos objetos:
@@ -28,7 +28,7 @@ Prompt: (ver templates/prompts_animacao.md)
 ```
 
 ## Tabela-resumo (entregar antes das cenas detalhadas)
-| # | Tempo | Escala | Narração (resumo) | Ação principal | Câmera | Foco coral / escala |
+| # | Tempo | Escala | Narração (resumo) | Ação principal | Câmera | Objeto-foco / escala |
 |---|---|---|---|---|---|---|
 
 ## Checks do storyboard

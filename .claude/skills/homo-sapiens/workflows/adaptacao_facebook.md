@@ -5,7 +5,7 @@
 ## 1. O que a Meta diz (fontes públicas, verificar periodicamente)
 - Jul/2025: anúncio de redução de alcance e monetização para contas que repostam conteúdo não original (TechCrunch, 14/07/2025).
 - Mar/2026: atualização das diretrizes de conteúdo original no Feed e Reels — conteúdo próprio é priorizado; "costurar clipes" ou narrar por cima de material alheio sem acrescentar valor tende a ser despriorizado (about.fb.com, "Rewarding Original Creators on Facebook", mar/2026).
-- Conteúdo com IA fotorrealista deve seguir as regras de rotulagem da Meta ("AI info"). Nosso estilo low poly é claramente estilizado, mas se usar geração por IA, verifique as regras vigentes na Central de Ajuda antes de publicar.
+- Conteúdo com IA fotorrealista deve seguir as regras de rotulagem da Meta ("AI info"). Nosso estilo (v2) é **semi-realista** e deve ser gerado por IA em boa parte: aplique o rótulo de IA sempre que as regras vigentes da Central de Ajuda pedirem; na dúvida, rotule.
 **Consequência:** a operação inteira é de conteúdo 100% original (roteiro, personagens, animação). Nunca usar trechos das referências.
 
 ## 2. Especificação técnica
@@ -27,7 +27,7 @@
 | Duração | 45–50 s (1 caso) | 62–70 s (2 casos com ponte) | Tempo médio assistido e % que assistiu até o fim |
 | Gancho | Pergunta + clímax | Clímax mudo 1 s + pergunta | Retenção nos 3 s iniciais |
 | Final | Corte seco | Rima visual + 1 s de respiro | Replays / tempo médio |
-| Abertura narrativa | Zé no mundo primeiro | Macro do corpo primeiro | Retenção 3 s |
+| Abertura | Macro do problema | Plano de contexto (rosto/mão) → macro | Retenção 3 s |
 | Voz | Masculina | Feminina | Tempo médio |
 - Mínimo de 3 vídeos por variante antes de concluir; comparar temas de interesse parecido.
 - Registrar resultados em `research/testes_facebook.md` (criar no primeiro teste), com data, link e números **tirados do Insights**, nunca estimados.

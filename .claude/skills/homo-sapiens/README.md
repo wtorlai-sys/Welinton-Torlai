@@ -1,6 +1,6 @@
 # Skill HOMO SAPIENS
 
-Estúdio de shorts verticais (9:16) de curiosidade científica e corpo humano em **3D low poly com personagens**, em português do Brasil, com foco em **Facebook Reels**. Construída a partir da engenharia reversa de 3 vídeos do perfil TikTok `@homosapienstv` e da investigação pública do perfil.
+Estúdio de shorts verticais (9:16) de curiosidade científica e corpo humano em **3D estilizado-realista (macro clínico de partes do corpo)**, em português do Brasil, com foco em **Facebook Reels**. Construída a partir da engenharia reversa de 3 vídeos do perfil TikTok `@homosapienstv` e da investigação pública do perfil.
 
 ## Como usar
 No Claude Code, dentro deste projeto, peça normalmente — a skill é carregada pela descrição — ou chame direto:
@@ -27,7 +27,7 @@ homo-sapiens/
 │   └── dna_criativo.md         ← identidade visual, narrativa e editorial
 ├── visual/
 │   ├── guia_consistencia_visual.md ← modelagem, materiais, paleta, luz, câmera, legendas
-│   └── fichas_personagens.md   ← Zé, Dra. Lia, figurantes, fauna, ambientes, ficha de episódio
+│   └── fichas_personagens.md   ← paciente, mãos do profissional, kit de instrumentos, ambientes, ficha de episódio
 ├── templates/
 │   ├── gerador_de_ideias.md    ← motor de combinação + 11 campos + notas
 │   ├── roteiro.md              ← regras de escrita, orçamento de palavras, ElevenLabs
@@ -52,7 +52,7 @@ homo-sapiens/
 - **Verificado (fonte primária):** os 3 vídeos — duração, cortes, ritmo da fala, transcrição, quadros, loudness, voz.
 - **Verificado (indireto):** datas de publicação pelos IDs; títulos e alguns números de curtidas via snippets de busca.
 - **Não verificado:** visualizações por vídeo, seguidores atuais, retenção (o TikTok e os agregadores estavam bloqueados na rede da sessão). Ver `research/perfil_referencia.md` §1.
-- **Diferença importante:** as referências **não são low poly** (são 3D estilizado-realista, sem personagens de corpo inteiro). O low poly com personagens é a identidade própria pedida para a operação.
+- **Estilo:** a v1 era low poly com personagens; em 14/12/2026 o usuário escolheu ficar perto do visual das referências (v2, macro clínico). O demo do anzol foi feito na v1: a estrutura do roteiro continua válida, o visual não.
 
 ## Dependências opcionais
 `ffmpeg` (análise de vídeo) · `pip install faster-whisper` (transcrição) · conta ElevenLabs (narração) · Blender/Three.js ou gerador de vídeo por IA (animação).
