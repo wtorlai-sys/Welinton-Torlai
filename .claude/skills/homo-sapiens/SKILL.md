@@ -42,7 +42,7 @@ Visual: low poly facetado premium, personagens de corpo inteiro (Zé, Dra. Lia),
 Exemplo completo de saída (ideias → roteiro → storyboard → prompts → QC): `exemplos/demo_01_anzol_ferrao.md`. Use-o como padrão de qualidade e de formato.
 
 ## Fluxo padrão de um episódio
-1. **Ideias:** 5 ideias pelo template, tabela de notas, recomendação de 1 com motivo. **Pare** e espere a escolha (a menos que o usuário já tenha escolhido).
+1. **Ideias:** 5 ideias pelo template (**mín. 4 do núcleo**: tirar algo do corpo / algo preso sob a pele / procedimento por dentro — ver `templates/gerador_de_ideias.md` §0), tabela de notas, recomendação de 1 com motivo. **Pare** e espere a escolha (a menos que o usuário já tenha escolhido).
 2. **Verificação:** fontes para cada afirmação (busca na web; fontes de nível 1–3). Tema sem base → avise e troque.
 3. **Roteiro:** dentro do orçamento de palavras; narração pronta para ElevenLabs; blocos com tempos; tabela de fontes; legenda do post.
 4. **Ficha do episódio:** personagens, lado da lesão, objeto-chave e escala, ambientes, estados.

@@ -1,5 +1,12 @@
 # Gerador de ideias — Homo Sapiens
 
+## 0. Núcleo primeiro (regra de proporção)
+O formato das referências é **um só**: *algo errado dentro ou na superfície do corpo + o que acontece + como o profissional resolve, mostrado passo a passo e por dentro* (piercing engolido → farpa; cera → inseto no ouvido; cirurgia a laser no olho).
+- Em cada lista de 5 ideias, **no mínimo 4 são do NÚCLEO**: (a) "Como tiram X do corpo?", (b) "O que acontece quando X fica dentro/sob a pele?", (c) "Como é o procedimento Y por dentro?".
+- O NÚCLEO exige: uma parte do corpo como protagonista, um procedimento com 3+ passos e ferramenta, uma visão interna (corte/POV).
+- Categorias de expansão (bicho vs corpo, mitos, objetos por dentro, limites do corpo) **só** como 5ª ideia ou quando o usuário pedir.
+- Teste rápido: "isso poderia ser um vídeo do perfil de referência, com outro tema?" Se não, não é núcleo.
+
 ## 1. Motor de combinação (gera ideias ilimitadas)
 Escolha 1 item de cada coluna e teste se a frase resultante é uma pergunta que alguém faria.
 
