@@ -157,3 +157,9 @@ O "NÃO" do plano 13 é o único texto vermelho grande do vídeo.
   e a 14 em 2, para manter cortes a cada 1,5–3 s.
 - Rótulos: pílulas ancoradas em pontos 3D e presas à área segura; único texto grande vermelho = "NÃO".
 - Render: `npx remotion render Parede out/parede.mp4` (sem trilha nem SFX ainda; só narração).
+
+## Publicação (Facebook)
+- Título: **Não é a parede que segura o prédio 🧱 (mas cuidado antes de quebrar uma)**
+- Alternativas: "Tirei todas as paredes desse prédio… e ele continuou de pé" · "Você sabe o que realmente segura a sua casa?"
+- Hashtags: #construção #engenharia #reforma #obra #curiosidades #comofunciona #explicando3d
+- Render corrigido: frames em mosaico ("piscadas") vinham do render com 4 abas em swangle; `remotion.config.ts` agora usa concorrência 1.
