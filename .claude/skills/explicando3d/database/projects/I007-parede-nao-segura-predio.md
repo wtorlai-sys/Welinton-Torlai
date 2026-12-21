@@ -81,6 +81,36 @@ Voz calma e segura, 175–185 ppm (padrão A8). Única pausa longa (~0,6 s): ant
 | 17 | 56,1–59,7 | 3,6 | "Por isso, antes de quebrar qualquer parede, chama um engenheiro." | Engenheira low-poly com capacete e prancheta ao lado da parede; marreta pousada no chão | Médio | Ícone de capacete pop | Pílula verde "CHAMA UM ENGENHEIRO" | pop | Corte seco |
 | 18 | 59,7–62,2 (+~1,5 s de respiro) | 2,5 | "Você já reformou alguma casa? Comenta aqui." | **Mesmo enquadramento do plano 1** (loop): prédio inteiro ao sol | Mesma órbita do início | Balão branco "COMENTA AQUI" + botão vermelho "+ SEGUIR" | — | pops ×2; trilha resolve | Fim seco (loop para o frame 0) |
 
+## Narração gravada (2026-12-21)
+- Arquivo: `public/audio/parede-nao-segura.mp3` (ElevenLabs, voz "David – Engaging", 59,32 s, mono 44,1 kHz).
+- Legendas palavra a palavra: `public/timestamps/parede-nao-segura.json` (formato `[{text,start,end}]`, lido por
+  `src/lib/timestamps.ts`). Texto do roteiro com tempos do faster-whisper (medium): 171/171 palavras, nenhuma divergência.
+- Duração final do vídeo: **60,5 s = 1.815 frames**.
+- A pausa antes do "Não." saiu com 0,38 s (o roteiro previa 0,6 s). Opcional: inserir 0,25 s de silêncio em 41,52 s na edição
+  e deslocar os tempos seguintes.
+
+### Storyboard nos tempos reais
+| # | Início (s) | Fim (s) | Frames (30 fps) | Cena | Sincronia |
+|---|---|---|---|---|---|
+| 1 | 0.00 | 2.24 | 0–66 | Prédio pronto (gancho) | "Não" no frame 0 |
+| 2 | 2.24 | 6.10 | 67–182 | Paredes somem andar por andar; esqueleto de pé + vaso na sacada | "todas" 2,98 · "pé" 5,12 |
+| 3 | 6.10 | 8.04 | 183–240 | Título O ESQUELETO | "esqueleto" 7,2 |
+| 4 | 8.04 | 10.82 | 241–324 | Laje recebe os pesos | "laje" 10,1 |
+| 5 | 10.82 | 12.96 | 325–388 | Setas laje → vigas | "vigas" 12,2 |
+| 6 | 12.96 | 14.94 | 389–447 | Setas vigas → pilares | "pilares" 14,0 |
+| 7 | 14.94 | 19.74 | 448–591 | Mergulho até a sapata; leque no solo | "sapata" ~17,0 · "chão" 19,2 |
+| 8 | 19.74 | 23.16 | 592–694 | Raio-X do pilar; título AÇO | "aço" 22,34 (pausa de 0,24 s antes) |
+| 9 | 23.16 | 27.00 | 695–809 | Esmagar ✓ / esticar ✗ | "racha" ~25,2 |
+| 10 | 27.00 | 29.46 | 810–883 | Viga entorta, trinca embaixo | "estica" ~29,0 |
+| 11 | 29.46 | 32.92 | 884–987 | Aço embaixo; trincas fecham; flash | "embaixo" ~31,8 |
+| 12 | 32.92 | 39.54 | 988–1185 | Paredes se montam: FECHAR · VENTO · BARULHO | beats 32,92 / 34,50 / 35,44 / 38,46 |
+| 13 | 39.54 | 42.56 | 1186–1276 | Morador com marreta → NÃO | "Não." 41,90 (silêncio da trilha 41,5–41,9) |
+| 14 | 42.56 | 48.24 | 1277–1446 | ALVENARIA ESTRUTURAL em raio-X | título em 46,02 |
+| 15 | 48.24 | 50.90 | 1447–1526 | Trincas, shake, ⏪ | "abaixo" ~50,3 |
+| 16 | 50.90 | 53.20 | 1527–1595 | Dois prédios iguais com "=" | "iguais" ~52,5 |
+| 17 | 53.20 | 56.96 | 1596–1708 | Engenheira | "engenheiro" ~55,9 |
+| 18 | 56.96 | 60.50 | 1709–1814 | Plano 1 de novo + COMENTA AQUI / + SEGUIR | balão em 58,30 · fim 60,5 (1,2 s de respiro) |
+
 ## Trilha sonora sugerida
 Instrumental "engenharia/curiosidade": pulsos leves de sintetizador + percussão de madeira, 100–110 BPM, contínua, 15–18 dB abaixo da
 voz. Corte total de 0,4 s no "Não." (plano 13) e retorno com o grave do plano 14. Master −14 LUFS.

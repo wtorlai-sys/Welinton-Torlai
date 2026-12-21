@@ -1,0 +1,857 @@
+[
+{
+"text": "Não",
+"start": 0.0,
+"end": 0.18
+},
+{
+"text": "é",
+"start": 0.18,
+"end": 0.36
+},
+{
+"text": "a",
+"start": 0.36,
+"end": 0.58
+},
+{
+"text": "parede",
+"start": 0.58,
+"end": 0.88
+},
+{
+"text": "que",
+"start": 0.88,
+"end": 1.02
+},
+{
+"text": "segura",
+"start": 1.02,
+"end": 1.3
+},
+{
+"text": "esse",
+"start": 1.3,
+"end": 1.5
+},
+{
+"text": "prédio.",
+"start": 1.5,
+"end": 2.06
+},
+{
+"text": "Olha",
+"start": 2.24,
+"end": 2.36
+},
+{
+"text": "só:",
+"start": 2.36,
+"end": 2.68
+},
+{
+"text": "dá",
+"start": 2.98,
+"end": 3.12
+},
+{
+"text": "pra",
+"start": 3.12,
+"end": 3.3
+},
+{
+"text": "tirar",
+"start": 3.3,
+"end": 3.58
+},
+{
+"text": "todas…",
+"start": 3.58,
+"end": 4.1
+},
+{
+"text": "e",
+"start": 4.54,
+"end": 4.6
+},
+{
+"text": "ele",
+"start": 4.6,
+"end": 4.84
+},
+{
+"text": "continua",
+"start": 4.84,
+"end": 5.12
+},
+{
+"text": "de",
+"start": 5.12,
+"end": 5.38
+},
+{
+"text": "pé.",
+"start": 5.38,
+"end": 5.62
+},
+{
+"text": "Quem",
+"start": 6.1,
+"end": 6.2
+},
+{
+"text": "segura",
+"start": 6.2,
+"end": 6.76
+},
+{
+"text": "é",
+"start": 6.76,
+"end": 6.94
+},
+{
+"text": "o",
+"start": 6.94,
+"end": 7.12
+},
+{
+"text": "esqueleto.",
+"start": 7.12,
+"end": 7.9
+},
+{
+"text": "Todo",
+"start": 8.04,
+"end": 8.24
+},
+{
+"text": "o",
+"start": 8.24,
+"end": 8.42
+},
+{
+"text": "peso",
+"start": 8.42,
+"end": 8.58
+},
+{
+"text": "começa",
+"start": 8.58,
+"end": 8.96
+},
+{
+"text": "lá",
+"start": 8.96,
+"end": 9.22
+},
+{
+"text": "em",
+"start": 9.22,
+"end": 9.44
+},
+{
+"text": "cima,",
+"start": 9.44,
+"end": 9.7
+},
+{
+"text": "na",
+"start": 9.82,
+"end": 10.02
+},
+{
+"text": "laje.",
+"start": 10.02,
+"end": 10.64
+},
+{
+"text": "A",
+"start": 10.82,
+"end": 10.98
+},
+{
+"text": "laje",
+"start": 10.98,
+"end": 11.3
+},
+{
+"text": "empurra",
+"start": 11.3,
+"end": 11.6
+},
+{
+"text": "o",
+"start": 11.6,
+"end": 11.78
+},
+{
+"text": "peso",
+"start": 11.78,
+"end": 11.94
+},
+{
+"text": "pras",
+"start": 11.94,
+"end": 12.28
+},
+{
+"text": "vigas.",
+"start": 12.28,
+"end": 12.72
+},
+{
+"text": "As",
+"start": 12.96,
+"end": 13.2
+},
+{
+"text": "vigas",
+"start": 13.2,
+"end": 13.56
+},
+{
+"text": "passam",
+"start": 13.56,
+"end": 13.88
+},
+{
+"text": "pros",
+"start": 13.88,
+"end": 14.04
+},
+{
+"text": "pilares.",
+"start": 14.04,
+"end": 14.64
+},
+{
+"text": "Os",
+"start": 14.94,
+"end": 15.14
+},
+{
+"text": "pilares",
+"start": 15.14,
+"end": 15.5
+},
+{
+"text": "descem",
+"start": 15.5,
+"end": 15.88
+},
+{
+"text": "tudo",
+"start": 15.88,
+"end": 16.18
+},
+{
+"text": "até",
+"start": 16.18,
+"end": 16.44
+},
+{
+"text": "a",
+"start": 16.44,
+"end": 16.58
+},
+{
+"text": "fundação,",
+"start": 16.58,
+"end": 17.1
+},
+{
+"text": "a",
+"start": 17.3,
+"end": 17.52
+},
+{
+"text": "sapata,",
+"start": 17.52,
+"end": 18.0
+},
+{
+"text": "que",
+"start": 18.16,
+"end": 18.38
+},
+{
+"text": "espalha",
+"start": 18.38,
+"end": 18.66
+},
+{
+"text": "o",
+"start": 18.66,
+"end": 18.82
+},
+{
+"text": "peso",
+"start": 18.82,
+"end": 18.96
+},
+{
+"text": "no",
+"start": 18.96,
+"end": 19.2
+},
+{
+"text": "chão.",
+"start": 19.2,
+"end": 19.62
+},
+{
+"text": "E",
+"start": 19.74,
+"end": 19.9
+},
+{
+"text": "por",
+"start": 19.9,
+"end": 20.1
+},
+{
+"text": "dentro",
+"start": 20.1,
+"end": 20.3
+},
+{
+"text": "desse",
+"start": 20.3,
+"end": 20.54
+},
+{
+"text": "concreto",
+"start": 20.54,
+"end": 20.98
+},
+{
+"text": "tem",
+"start": 20.98,
+"end": 21.16
+},
+{
+"text": "um",
+"start": 21.16,
+"end": 21.38
+},
+{
+"text": "segredo:",
+"start": 21.38,
+"end": 22.1
+},
+{
+"text": "aço.",
+"start": 22.34,
+"end": 22.78
+},
+{
+"text": "O",
+"start": 23.16,
+"end": 23.42
+},
+{
+"text": "concreto",
+"start": 23.42,
+"end": 23.72
+},
+{
+"text": "aguenta",
+"start": 23.72,
+"end": 24.14
+},
+{
+"text": "ser",
+"start": 24.14,
+"end": 24.3
+},
+{
+"text": "esmagado,",
+"start": 24.3,
+"end": 24.94
+},
+{
+"text": "mas",
+"start": 25.12,
+"end": 25.36
+},
+{
+"text": "racha",
+"start": 25.36,
+"end": 25.72
+},
+{
+"text": "quando",
+"start": 25.72,
+"end": 25.92
+},
+{
+"text": "é",
+"start": 25.92,
+"end": 26.14
+},
+{
+"text": "esticado.",
+"start": 26.14,
+"end": 26.72
+},
+{
+"text": "Quando",
+"start": 27.0,
+"end": 27.2
+},
+{
+"text": "a",
+"start": 27.2,
+"end": 27.32
+},
+{
+"text": "viga",
+"start": 27.32,
+"end": 27.46
+},
+{
+"text": "entorta,",
+"start": 27.46,
+"end": 27.98
+},
+{
+"text": "a",
+"start": 28.18,
+"end": 28.26
+},
+{
+"text": "parte",
+"start": 28.26,
+"end": 28.52
+},
+{
+"text": "de",
+"start": 28.52,
+"end": 28.74
+},
+{
+"text": "baixo",
+"start": 28.74,
+"end": 28.92
+},
+{
+"text": "estica.",
+"start": 28.92,
+"end": 29.46
+},
+{
+"text": "Por",
+"start": 29.46,
+"end": 29.96
+},
+{
+"text": "isso",
+"start": 29.96,
+"end": 30.12
+},
+{
+"text": "as",
+"start": 30.12,
+"end": 30.34
+},
+{
+"text": "barras",
+"start": 30.34,
+"end": 30.6
+},
+{
+"text": "de",
+"start": 30.6,
+"end": 30.8
+},
+{
+"text": "aço",
+"start": 30.8,
+"end": 30.98
+},
+{
+"text": "ficam",
+"start": 30.98,
+"end": 31.34
+},
+{
+"text": "justamente",
+"start": 31.34,
+"end": 31.88
+},
+{
+"text": "embaixo.",
+"start": 31.88,
+"end": 32.36
+},
+{
+"text": "Então",
+"start": 32.92,
+"end": 33.08
+},
+{
+"text": "pra",
+"start": 33.08,
+"end": 33.28
+},
+{
+"text": "que",
+"start": 33.28,
+"end": 33.46
+},
+{
+"text": "serve",
+"start": 33.46,
+"end": 33.66
+},
+{
+"text": "a",
+"start": 33.66,
+"end": 33.9
+},
+{
+"text": "parede?",
+"start": 33.9,
+"end": 34.24
+},
+{
+"text": "Pra",
+"start": 34.5,
+"end": 34.68
+},
+{
+"text": "fechar.",
+"start": 34.68,
+"end": 35.1
+},
+{
+"text": "Ela",
+"start": 35.44,
+"end": 35.62
+},
+{
+"text": "separa",
+"start": 35.62,
+"end": 36.0
+},
+{
+"text": "os",
+"start": 36.0,
+"end": 36.22
+},
+{
+"text": "cômodos,",
+"start": 36.22,
+"end": 36.7
+},
+{
+"text": "segura",
+"start": 36.92,
+"end": 37.06
+},
+{
+"text": "o",
+"start": 37.06,
+"end": 37.24
+},
+{
+"text": "vento",
+"start": 37.24,
+"end": 37.52
+},
+{
+"text": "e",
+"start": 37.52,
+"end": 37.66
+},
+{
+"text": "o",
+"start": 37.66,
+"end": 37.86
+},
+{
+"text": "barulho.",
+"start": 37.86,
+"end": 38.28
+},
+{
+"text": "Não",
+"start": 38.46,
+"end": 38.72
+},
+{
+"text": "o",
+"start": 38.72,
+"end": 38.92
+},
+{
+"text": "prédio.",
+"start": 38.92,
+"end": 39.42
+},
+{
+"text": "Então",
+"start": 39.54,
+"end": 39.8
+},
+{
+"text": "eu",
+"start": 39.8,
+"end": 40.02
+},
+{
+"text": "posso",
+"start": 40.02,
+"end": 40.18
+},
+{
+"text": "derrubar",
+"start": 40.18,
+"end": 40.62
+},
+{
+"text": "qualquer",
+"start": 40.62,
+"end": 41.0
+},
+{
+"text": "parede?",
+"start": 41.0,
+"end": 41.52
+},
+{
+"text": "Não.",
+"start": 41.9,
+"end": 42.2
+},
+{
+"text": "Em",
+"start": 42.56,
+"end": 42.74
+},
+{
+"text": "muitas",
+"start": 42.74,
+"end": 43.02
+},
+{
+"text": "casas",
+"start": 43.02,
+"end": 43.42
+},
+{
+"text": "e",
+"start": 43.42,
+"end": 43.58
+},
+{
+"text": "prédios,",
+"start": 43.58,
+"end": 43.92
+},
+{
+"text": "a",
+"start": 44.06,
+"end": 44.26
+},
+{
+"text": "parede",
+"start": 44.26,
+"end": 44.56
+},
+{
+"text": "é",
+"start": 44.56,
+"end": 44.86
+},
+{
+"text": "a",
+"start": 44.86,
+"end": 44.92
+},
+{
+"text": "própria",
+"start": 44.92,
+"end": 45.2
+},
+{
+"text": "estrutura.",
+"start": 45.2,
+"end": 45.84
+},
+{
+"text": "Se",
+"start": 46.02,
+"end": 46.2
+},
+{
+"text": "chama",
+"start": 46.2,
+"end": 46.44
+},
+{
+"text": "alvenaria",
+"start": 46.44,
+"end": 47.2
+},
+{
+"text": "estrutural.",
+"start": 47.2,
+"end": 47.82
+},
+{
+"text": "Tira",
+"start": 48.24,
+"end": 48.36
+},
+{
+"text": "uma",
+"start": 48.36,
+"end": 48.6
+},
+{
+"text": "dessas…",
+"start": 48.6,
+"end": 48.96
+},
+{
+"text": "e",
+"start": 48.96,
+"end": 49.36
+},
+{
+"text": "tudo",
+"start": 49.36,
+"end": 49.72
+},
+{
+"text": "pode",
+"start": 49.72,
+"end": 49.92
+},
+{
+"text": "vir",
+"start": 49.92,
+"end": 50.12
+},
+{
+"text": "abaixo.",
+"start": 50.12,
+"end": 50.76
+},
+{
+"text": "Por",
+"start": 50.9,
+"end": 51.2
+},
+{
+"text": "fora,",
+"start": 51.2,
+"end": 51.48
+},
+{
+"text": "as",
+"start": 51.7,
+"end": 51.84
+},
+{
+"text": "duas",
+"start": 51.84,
+"end": 52.0
+},
+{
+"text": "parecem",
+"start": 52.0,
+"end": 52.5
+},
+{
+"text": "iguais.",
+"start": 52.5,
+"end": 52.94
+},
+{
+"text": "Por",
+"start": 53.2,
+"end": 53.4
+},
+{
+"text": "isso,",
+"start": 53.4,
+"end": 53.76
+},
+{
+"text": "antes",
+"start": 53.82,
+"end": 54.06
+},
+{
+"text": "de",
+"start": 54.06,
+"end": 54.24
+},
+{
+"text": "quebrar",
+"start": 54.24,
+"end": 54.54
+},
+{
+"text": "qualquer",
+"start": 54.54,
+"end": 54.98
+},
+{
+"text": "parede,",
+"start": 54.98,
+"end": 55.7
+},
+{
+"text": "chama",
+"start": 55.88,
+"end": 55.96
+},
+{
+"text": "um",
+"start": 55.96,
+"end": 56.16
+},
+{
+"text": "engenheiro.",
+"start": 56.16,
+"end": 56.54
+},
+{
+"text": "Você",
+"start": 56.96,
+"end": 57.16
+},
+{
+"text": "já",
+"start": 57.16,
+"end": 57.36
+},
+{
+"text": "reformou",
+"start": 57.36,
+"end": 57.74
+},
+{
+"text": "alguma",
+"start": 57.74,
+"end": 57.94
+},
+{
+"text": "casa?",
+"start": 57.94,
+"end": 58.3
+},
+{
+"text": "Comenta",
+"start": 58.3,
+"end": 58.9
+},
+{
+"text": "aqui!",
+"start": 58.9,
+"end": 59.08
+}
+]
