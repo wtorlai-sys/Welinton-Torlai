@@ -1,6 +1,8 @@
 # Inventário editorial do perfil de referência ("Explicando 3D")
 
-**Última consulta bem-sucedida ao perfil:** nunca (ver log em `config/reference-sources.md`).
+**Última consulta ao perfil:** 2026-12-21 — parcial: só o cabeçalho (182.780 seguidores; bio "Como as coisas funcionam por
+dentro · Explicado em 3D, em 1 minuto"). A lista de vídeos exige login (ver log em `config/reference-sources.md`).
+`[INF]` Posicionamento editorial declarado: **"como as coisas funcionam por dentro", ~1 minuto, 3D** — usar como filtro de pauta.
 **Cobertura atual:** apenas os vídeos fornecidos pelo usuário. A lista completa do perfil é DESCONHECIDA — não concluir que
 um tema é inédito no perfil só porque não está aqui.
 

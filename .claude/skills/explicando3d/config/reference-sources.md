@@ -2,10 +2,12 @@
 
 ## Fonte principal — perfil do Facebook
 - **Link fornecido:** https://www.facebook.com/share/1ADyUMfxHi/?mibextid=wwXIfr
-- **Nome provável:** "Explicando 3D". `[OBS]` Os CTAs falados de V02 ("siga o Explicando 3D") e V04 ("segue o perfil para
-  mais explicações em 3D") citam esse nome, e V01/V03 têm marca d'água "Explicando3d". `[INF]` Que o link leve a esse perfil **não foi confirmado**: o Facebook não abriu
-  (log abaixo). Confirme na primeira consulta que funcionar e corrija esta linha.
-- **URL canônica:** não confirmada (o link `/share/` redireciona; registre aqui o destino quando conseguir abrir).
+- **Nome:** "Explicando 3D" — ✅ confirmado em 2026-12-21 (o link de share redireciona para o perfil).
+- **Dados públicos do cabeçalho (sem login, 2026-12-21):** 182.780 seguidores · 392.714 "falando sobre isso" ·
+  bio: "🧊 Como as coisas funcionam por dentro / 🎬 Explicado em 3D, em 1 minuto / 👇 Como eu faço esses vídeos".
+- **Evidência anterior do nome:** `[OBS]` Os CTAs falados de V02 ("siga o Explicando 3D") e V04 ("segue o perfil para
+  mais explicações em 3D") citam esse nome, e V01/V03 têm marca d'água "Explicando3d". 
+- **URL canônica:** https://www.facebook.com/people/Explicando-3D/61595973933274/ (id 61595973933274)
 
 ## Escada de acesso (tente em ordem; pare na primeira que funcionar)
 1. **Fetch direto** (`curl`/web-fetch) do link de share e da URL canônica, com cliente honesto (sem user agent falso).
@@ -30,6 +32,7 @@ Se o bloqueio for de rede da sessão (erro de proxy/DNS), chame `update_environm
 | 2026-12-21 | curl direto (proxy da sessão) | ❌ falhou | Proxy recusou `www.facebook.com` (HTTP 403 — host não liberado na rede da sessão) |
 | 2026-12-21 | web-fetch (agente) | ❌ falhou | `getaddrinfo ENOTFOUND www.facebook.com` e `m.facebook.com` — host fora da rede permitida |
 | 2026-12-21 | curl direto após liberar `www.facebook.com`/`m.facebook.com` na rede | ❌ falhou | HTTP 400, página "Error": o Facebook recusa acesso anônimo automatizado. Não se tenta disfarçar o cliente (user agent falso). Próximo passo: navegador autenticado do usuário ou exportação CSV |
+| 2026-12-21 | curl direto (cliente padrão, seguindo redirecionamento) | ⚠️ parcial | Perfil abriu (HTTP 200): nome, URL, seguidores e bio lidos. Lista de vídeos NÃO vem no HTML sem login; `m.facebook.com` redireciona para login |
 
 ## Fontes secundárias (vídeos de referência fornecidos)
 Ver `database/reference-videos.md`. São a única evidência atual sobre o perfil. `[OBS]` Os 4 são do "Explicando 3D":
