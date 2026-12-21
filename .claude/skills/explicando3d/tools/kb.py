@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Viral Intelligence Engine — utilitário da base de conhecimento (database/*.md).
+Explicando3D — utilitário da base de conhecimento (database/*.md).
 
   python3 -I kb.py check "bananeira cacho"     tema já existe? (publicados, referências, sugeridas, produzidas)
   python3 -I kb.py check-file NOME.mp4         arquivo já analisado?

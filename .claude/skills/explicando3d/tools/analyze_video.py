@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Viral Intelligence Engine — análise audiovisual técnica de um vídeo.
+Explicando3D — análise audiovisual técnica de um vídeo.
 
 Gera DADOS MEDIDOS (nada de interpretação) para a engenharia reversa:
   * metadados (ffprobe)

@@ -1,14 +1,14 @@
 ---
-name: viral-intelligence-engine
+name: explicando3d
 description: Laboratório de inteligência viral. Faz engenharia reversa de vídeos de referência (frame a frame, roteiro, áudio, retenção), mantém uma base de conhecimento persistente, consulta o perfil de referência do Facebook ("Explicando 3D") e gera ideias, roteiros e storyboards originais em 3D low-poly. Usar quando o usuário disser ANALISAR VÍDEOS, NOVAS IDEIAS, DESENVOLVER IDEIA, ANALISAR CONCORRÊNCIA ou ATUALIZAR BASE, enviar vídeos para análise, ou pedir ideias, pautas, ganchos, roteiro ou storyboard baseados nas referências.
 ---
 
-# Viral Intelligence Engine
+# Explicando3D — laboratório de inteligência viral
 
 Sistema contínuo: **estudar referências → aprender padrões → descobrir oportunidades → produzir conteúdo original.**
 Tudo que é aprendido fica gravado em `database/` (versionado no git). Nada é inventado.
 
-Raiz da skill: `.claude/skills/viral-intelligence-engine/` (todos os caminhos abaixo são relativos a ela).
+Raiz da skill: `.claude/skills/explicando3d/` (todos os caminhos abaixo são relativos a ela).
 
 ## Comandos
 

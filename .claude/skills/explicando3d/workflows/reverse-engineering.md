@@ -26,7 +26,7 @@ A tabela cronológica cobre o vídeo inteiro, em batidas de 2–6 s (ou por plan
   Padrão só vira "recorrente" com ≥2 vídeos. OBS na seção de observações, HIP na seção de hipóteses.
 - `database/published-topics.md`: se houver evidência de que o vídeo é do perfil de referência (CTA, marca), registrar o tema
   com fonte "vídeo fornecido Vxx".
-- Commit: `git add .claude/skills/viral-intelligence-engine && git commit -m "VIE: análise Vxx"`.
+- Commit: `git add .claude/skills/explicando3d && git commit -m "Explicando3D: análise Vxx"`.
 
 ## 6. Responder ao usuário
 Resumo por vídeo (tema, duração, estrutura em 1 linha, 3 técnicas-chave), padrões novos/confirmados, limites da análise

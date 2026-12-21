@@ -5,7 +5,7 @@ Saída: dados medidos por vídeo, prontos para `reverse-engineering.md`.
 
 ## 1. Preparar
 ```bash
-SK=.claude/skills/viral-intelligence-engine
+SK=.claude/skills/explicando3d
 python3 -c "import cv2, faster_whisper" 2>/dev/null || pip install -q -r $SK/tools/requirements.txt
 python3 -I $SK/tools/kb.py next-id        # próximo Vxx livre
 python3 -I $SK/tools/kb.py check-file NOME_DO_ARQUIVO   # já analisado? (compara nome e duração)

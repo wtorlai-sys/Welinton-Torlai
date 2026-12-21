@@ -12,4 +12,4 @@ Use quando o usuário trouxer: novos vídeos, novos dados do perfil, decisão so
 | Aprendizado novo | `analyzed-patterns.md` | OBS ou HIP, com IDs de origem |
 
 Depois: `python3 -I tools/kb.py status` (confere consistência: IDs duplicados, links quebrados) e commit
-`VIE: atualizar base (resumo)`.
+`Explicando3D: atualizar base (resumo)`.
