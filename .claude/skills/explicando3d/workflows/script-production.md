@@ -33,7 +33,11 @@ Contar palavras: duração ≈ palavras ÷ 3 s (a 180 ppm). Ajustar até caber.
 - [ ] Cada cena tem função narrativa?
 - [ ] Conflito de estilo resolvido (3D low-poly × STYLE_GUIDE 2D-em-3D, se for renderizar neste repo)?
 
-## 5. Registrar
+## 5. Entregar ao usuário
+**Sempre colar o texto narrado completo (pronto para TTS) na resposta do chat** — pedido permanente do usuário. Junto: duração,
+nº de palavras, resumo do storyboard e caminho do arquivo do projeto.
+
+## 6. Registrar
 - Salvar o pacote em `database/projects/Innn-slug.md`; status da ideia → `em desenvolvimento`.
 - Quando o vídeo for renderizado/publicado → ATUALIZAR BASE (`produced-content.md`).
 - Para produzir as cenas: seguir `CLAUDE.md`/`STYLE_GUIDE.md` do repositório (Remotion + R3F) ou entregar a uma skill de
