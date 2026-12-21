@@ -8,8 +8,8 @@
 - **URL canônica:** não confirmada (o link `/share/` redireciona; registre aqui o destino quando conseguir abrir).
 
 ## Escada de acesso (tente em ordem; pare na primeira que funcionar)
-1. **Fetch direto** (`curl`/web-fetch) do link de share e da URL canônica. Funciona só se a rede da sessão permitir
-   `www.facebook.com`. Sem login, o Facebook costuma mostrar pouca coisa (nome, foto, às vezes as últimas publicações).
+1. **Fetch direto** (`curl`/web-fetch) do link de share e da URL canônica, com cliente honesto (sem user agent falso).
+   Testado em 2026-12-21 com a rede liberada: HTTP 400 — na prática **não funciona sem login**. Tente uma vez e passe ao 2.
 2. **Navegador autenticado autorizado pelo usuário**: Claude in Chrome, navegador do app desktop ou computador do usuário
    conectado (Remote Control). Abrir a aba "Reels"/"Vídeos" do perfil, rolar e anotar título/legenda, data e métricas visíveis.
 3. **Material do usuário**: exportação do Meta Business Suite (CSV) → `python3 -I tools/kb.py import-export arquivo.csv`;
@@ -29,6 +29,7 @@ Se o bloqueio for de rede da sessão (erro de proxy/DNS), chame `update_environm
 |---|---|---|---|
 | 2026-12-21 | curl direto (proxy da sessão) | ❌ falhou | Proxy recusou `www.facebook.com` (HTTP 403 — host não liberado na rede da sessão) |
 | 2026-12-21 | web-fetch (agente) | ❌ falhou | `getaddrinfo ENOTFOUND www.facebook.com` e `m.facebook.com` — host fora da rede permitida |
+| 2026-12-21 | curl direto após liberar `www.facebook.com`/`m.facebook.com` na rede | ❌ falhou | HTTP 400, página "Error": o Facebook recusa acesso anônimo automatizado. Não se tenta disfarçar o cliente (user agent falso). Próximo passo: navegador autenticado do usuário ou exportação CSV |
 
 ## Fontes secundárias (vídeos de referência fornecidos)
 Ver `database/reference-videos.md`. São a única evidência atual sobre o perfil. `[OBS]` Os 4 são do "Explicando 3D":
