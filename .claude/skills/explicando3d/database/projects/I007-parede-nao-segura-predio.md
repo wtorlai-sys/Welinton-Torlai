@@ -163,3 +163,6 @@ O "NÃO" do plano 13 é o único texto vermelho grande do vídeo.
 - Alternativas: "Tirei todas as paredes desse prédio… e ele continuou de pé" · "Você sabe o que realmente segura a sua casa?"
 - Hashtags: #construção #engenharia #reforma #obra #curiosidades #comofunciona #explicando3d
 - Render corrigido: frames em mosaico ("piscadas") vinham do render com 4 abas em swangle; `remotion.config.ts` agora usa concorrência 1.
+- Áudio (2026-12-21): trilha e SFX sintetizados por código (`scripts/gerar_audio_parede.py` → `public/audio/parede-musica.wav`
+  e `parede-sfx.wav`), mixados com ducking por `scripts/mixar_parede.sh` → `out/parede_final.mp4` (-14,5 LUFS).
+  O ElevenLabs recusou a chave da sessão (invalid_api_key), por isso não foi usado para os efeitos.
