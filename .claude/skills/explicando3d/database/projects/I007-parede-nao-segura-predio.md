@@ -147,3 +147,13 @@ O "NÃO" do plano 13 é o único texto vermelho grande do vídeo.
   pode comprometer o prédio.
 - **Segurança:** o roteiro nunca incentiva derrubar parede. A mensagem final é procurar um engenheiro (responsável técnico). Manter
   isso em qualquer edição.
+
+## Cenas montadas (2026-12-21)
+- Código: `src/episodes/parede/Video.tsx` (planos, câmeras, rótulos) e `src/episodes/parede/sets.tsx` (prédio de concreto
+  com pilares/vigas/lajes/sapatas, paredes de vedação que saltam, armação de aço em raio-X, viga que entorta, prédio de
+  alvenaria estrutural, personagens 3D low-poly). Composição `Parede` (1.815 frames, 30 fps, 1080×1920) em `src/Root.tsx`.
+- Personagens 3D low-poly (decisão do usuário), usando `src/components/Character.tsx`; isso diverge do STYLE_GUIDE (2D).
+- 18 cenas viraram 22 planos: a cena 12 foi dividida em 4 (FECHAR · CÔMODOS · VENTO/BARULHO · "não o prédio")
+  e a 14 em 2, para manter cortes a cada 1,5–3 s.
+- Rótulos: pílulas ancoradas em pontos 3D e presas à área segura; único texto grande vermelho = "NÃO".
+- Render: `npx remotion render Parede out/parede.mp4` (sem trilha nem SFX ainda; só narração).
